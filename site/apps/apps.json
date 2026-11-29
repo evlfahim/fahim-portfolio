@@ -1,8 +1,34 @@
 {
  "agent": "Sentry",
- "updated": "2026-11-29T23:24:12Z",
- "count": 45,
+ "updated": "2026-11-29T23:52:31Z",
+ "count": 46,
  "apps": [
+  {
+   "slug": "morningbrief",
+   "name": "MorningBrief",
+   "pitch": "An offline, local-first daily briefing that merges calendar, git, notes and focus logs into one actionable page that ends in a concrete plan, not a wall of data.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "obsidian",
+    "productivity",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-11-29T23:52:31Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/morningbrief/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/morningbrief/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": ""
+  },
   {
    "slug": "evidenceboard",
    "name": "EvidenceBoard",
