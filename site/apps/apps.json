@@ -1,12 +1,12 @@
 {
  "agent": "Sentry",
- "updated": "2026-11-29T23:24:08Z",
+ "updated": "2026-11-29T23:24:12Z",
  "count": 45,
  "apps": [
   {
    "slug": "evidenceboard",
    "name": "EvidenceBoard",
-   "pitch": "Local-first task board that auto-attaches commits, screenshots, notes and logs as proof; better than generic kanban by showing why a task is done.",
+   "pitch": "A local-first task board where every task carries its proof — commits, screenshots, notes and logs — so 'done' is verifiable, not just a checkbox.",
    "kind": "plugin",
    "kindName": "Plugin",
    "tags": [
@@ -15,9 +15,18 @@
     "web"
    ],
    "score": 8,
-   "finished": "2026-11-29T23:24:08Z",
+   "finished": "2026-11-29T23:24:12Z",
    "kept": false,
-   "images": [],
+   "images": [
+    {
+     "src": "apps/evidenceboard/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/evidenceboard/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
    "repo": ""
   },
   {
