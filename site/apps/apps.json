@@ -1,8 +1,33 @@
 {
  "agent": "Sentry",
- "updated": "2026-11-29T21:08:38Z",
- "count": 42,
+ "updated": "2026-11-29T21:36:43Z",
+ "count": 43,
  "apps": [
+  {
+   "slug": "pixelharvest",
+   "name": "PixelHarvest",
+   "pitch": "A browser-based pixel-art farming/idle game where you grow crops, manage a tiny farm, and repel pests with a survival pressure loop (pest waves, hunger/health, and timed harvests) that generic idle games lack.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-11-29T21:36:43Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/pixelharvest/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/pixelharvest/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": ""
+  },
   {
    "slug": "starling",
    "name": "Starling",
