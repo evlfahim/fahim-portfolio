@@ -1,0 +1,4 @@
+/about     /#profile  301
+/contact   /#comms    301
+/projects  /#arcade   301
+/projects/*  /#arcade 301

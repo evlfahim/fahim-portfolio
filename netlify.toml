@@ -1,2 +1,16 @@
-[build.environment]
-  NODE_VERSION = "14.17.0"
+# Static site: no build step. Netlify serves the site/ folder as it is.
+[build]
+  publish = "site"
+  command = ""
+
+# The Arcade feed changes whenever Jarvis's Sentry finishes an app: always revalidate it.
+[[headers]]
+  for = "/apps/apps.json"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"

@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fahim Bin Lokman · Cloud & AI Engineer</title>
+  <meta name="description" content="Fahim Bin Lokman: Senior Cloud & AI Engineer and Solutions Architect. Plus the Arcade: apps built around the clock by Sentry, the autonomous AI build agent he engineered.">
+  <meta name="theme-color" content="#05060f">
+  <meta property="og:title" content="Fahim Bin Lokman · Cloud & AI Engineer">
+  <meta property="og:description" content="Player One: AI systems, cloud architecture and an autonomous agent that ships apps while he sleeps.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="bg" aria-hidden="true"></canvas>
+  <div class="scanlines" aria-hidden="true"></div>
+  <div id="cursor" aria-hidden="true"><div class="ring"></div><div class="dot"></div></div>
+
+  <!-- Boot sequence -->
+  <div id="boot" role="dialog" aria-label="Loading">
+    <div class="boot-inner">
+      <div class="boot-logo">FBL<span>//</span>OS</div>
+      <pre id="boot-log"></pre>
+      <div class="boot-bar"><i></i></div>
+      <button id="boot-go" class="btn primary" hidden>▶ PRESS START</button>
+      <div class="boot-skip">click or press any key to skip</div>
+    </div>
+  </div>
+
+  <!-- HUD -->
+  <header id="hud">
+    <a href="#home" class="logo" data-sfx>FBL<span>//</span></a>
+    <nav id="levels" aria-label="Sections">
+      <a href="#home" data-level="home"><b>01</b>Start</a>
+      <a href="#profile" data-level="profile"><b>02</b>Player</a>
+      <a href="#skills" data-level="skills"><b>03</b>Skill tree</a>
+      <a href="#arcade" data-level="arcade"><b>04</b>Arcade</a>
+      <a href="#missions" data-level="missions"><b>05</b>Missions</a>
+      <a href="#comms" data-level="comms"><b>06</b>Comms</a>
+    </nav>
+    <div class="hud-right">
+      <button id="trophies" class="chip" title="Achievements" data-sfx>🏆 <span id="trophy-count">0/8</span></button>
+      <button id="sfx" class="chip" title="Sound effects" aria-pressed="false" data-sfx>🔇</button>
+      <button id="menu" class="chip only-mobile" aria-label="Menu">☰</button>
+    </div>
+    <div id="xp"><i></i><span id="xp-label">XP 0%</span></div>
+  </header>
+
+  <main>
+    <!-- 01 HERO -->
+    <section id="home" class="level hero">
+      <div class="hero-text">
+        <div class="tag mono"><span class="blink">●</span> PLAYER ONE · ONLINE · ABU DHABI</div>
+        <h1 class="glitch" data-text="FAHIM BIN LOKMAN">FAHIM BIN LOKMAN</h1>
+        <p class="role mono">&gt; <span id="role"></span><span class="caret">▌</span></p>
+        <p class="lede">I design, build and scale production AI systems on serious cloud infrastructure.
+          I also engineered <b>Sentry</b>, an autonomous agent that keeps shipping apps while I sleep.</p>
+        <div class="cta">
+          <a href="#arcade" class="btn primary" data-sfx>▶ Enter the Arcade</a>
+          <a href="files/CV- Fahim Bin Lokman.pdf" download class="btn" data-sfx>⬇ Download CV</a>
+          <button id="play" class="btn ghost" data-sfx>🎮 Play Bug Hunt</button>
+        </div>
+        <div class="stats">
+          <div><b id="stat-apps">35</b><span>apps shipped by my agent</span></div>
+          <div><b>CKA</b><span>Kubernetes Administrator</span></div>
+          <div><b>RHCE</b><span>Red Hat OpenStack</span></div>
+          <div><b>MSc</b><span>Computer Science</span></div>
+        </div>
+      </div>
+      <div class="hero-core">
+        <canvas id="core" aria-label="Interactive neural core: move the mouse, click to pulse"></canvas>
+        <div class="core-hint mono">drag to spin · click to pulse</div>
+      </div>
+      <a href="#profile" class="scroll-hint mono" data-sfx>SCROLL TO LEVEL UP ↓</a>
+    </section>
+
+    <!-- 02 PROFILE -->
+    <section id="profile" class="level">
+      <h2 class="level-title"><span>02</span>Player profile</h2>
+      <div class="profile-grid">
+        <article class="panel card-player reveal">
+          <div class="avatar" aria-hidden="true"><span>FBL</span></div>
+          <h3>Fahim Bin Lokman</h3>
+          <div class="class mono">CLASS: Cloud &amp; AI Architect</div>
+          <p>Strategic AI/ML engineer and cloud solutions architect. I combine hands-on machine learning
+            (LLMs, RAG, vector search) with robust cloud architecture (Kubernetes, serverless, MLOps), and I lead
+            end-to-end delivery, from reference architectures to cost-optimised, secure production services.</p>
+          <div id="attributes"></div>
+          <div class="badges">
+            <span class="badge">🛡 Certified Kubernetes Administrator</span>
+            <span class="badge">🎩 Red Hat Certified Engineer · OpenStack</span>
+            <span class="badge">🎓 MSc Computer Science · University of South Wales</span>
+          </div>
+        </article>
+        <article class="panel reveal">
+          <h3 class="mono small">QUEST LOG</h3>
+          <ol id="quests" class="quests"></ol>
+        </article>
+      </div>
+    </section>
+
+    <!-- 03 SKILLS -->
+    <section id="skills" class="level">
+      <h2 class="level-title"><span>03</span>Skill tree</h2>
+      <p class="sub">Hover a branch to light it up. Every node is something I've shipped to production.</p>
+      <div id="tree" class="tree"></div>
+    </section>
+
+    <!-- 04 ARCADE -->
+    <section id="arcade" class="level">
+      <h2 class="level-title"><span>04</span>The Arcade</h2>
+      <div class="arcade-intro panel reveal">
+        <div>
+          <p><b>Every cartridge here was designed, built, tested, reviewed and shipped by Sentry</b>: the autonomous
+            build agent I engineered. It runs around the clock on my own AI hardware, picks ideas by studying what the
+            best open-source projects are missing, then plans, codes, tests, gets a code review, takes screenshots and
+            publishes. New cartridges appear here automatically.</p>
+        </div>
+        <div class="live mono"><span class="pulse"></span> LIVE FEED<br><b id="arcade-count">–</b> cartridges<br><small id="arcade-updated"></small></div>
+      </div>
+      <div class="arcade-bar">
+        <div id="filters" role="tablist" aria-label="Filter apps"></div>
+        <div class="arcade-tools">
+          <input id="search" type="search" placeholder="Search cartridges…" aria-label="Search apps">
+          <select id="sort" aria-label="Sort apps"><option value="new">Newest</option><option value="score">Top rated</option><option value="name">A–Z</option></select>
+        </div>
+      </div>
+      <div id="cartridges" class="cartridges" aria-live="polite"></div>
+    </section>
+
+    <!-- 05 MISSIONS -->
+    <section id="missions" class="level">
+      <h2 class="level-title"><span>05</span>Completed missions</h2>
+      <p class="sub">Earlier products I built by hand, for clients and companies.</p>
+      <div id="mission-list" class="missions"></div>
+    </section>
+
+    <!-- 06 COMMS -->
+    <section id="comms" class="level">
+      <h2 class="level-title"><span>06</span>Open a channel</h2>
+      <div class="comms-grid">
+        <div class="panel terminal reveal">
+          <div class="term-bar"><i></i><i></i><i></i><span class="mono">comms@fbl:~</span></div>
+          <div class="term-body mono">
+            <p><span class="p">$</span> whoami</p>
+            <p class="out">Senior Cloud &amp; AI Engineer · Solutions Architect</p>
+            <p><span class="p">$</span> locate fahim</p>
+            <p class="out">📍 Abu Dhabi, UAE</p>
+            <p><span class="p">$</span> contact --list</p>
+            <p class="out">✉ <button class="link copy" data-copy="evlfahim@gmail.com" data-sfx>evlfahim@gmail.com</button> <small>(click to copy)</small></p>
+            <p class="out">☎ <a href="tel:+971564206942" class="link">+971 56 420 6942</a></p>
+            <p class="out socials">
+              <a href="https://github.com/evlfahim" target="_blank" rel="noopener" class="link">github</a> ·
+              <a href="https://www.linkedin.com/in/fahim-bin-lokman-453447143" target="_blank" rel="noopener" class="link">linkedin</a> ·
+              <a href="https://twitter.com/evlfahim" target="_blank" rel="noopener" class="link">twitter</a> ·
+              <a href="https://www.youtube.com/c/fahimbinlokman" target="_blank" rel="noopener" class="link">youtube</a>
+            </p>
+          </div>
+        </div>
+        <form id="contact" class="panel reveal">
+          <h3 class="mono small">TRANSMIT MESSAGE</h3>
+          <label>Callsign<input name="name" required placeholder="Your name"></label>
+          <label>Return frequency<input name="email" type="email" required placeholder="you@example.com"></label>
+          <label>Message<textarea name="message" rows="5" required placeholder="Let's build something…"></textarea></label>
+          <button class="btn primary" type="submit" data-sfx>⟶ Transmit</button>
+          <p class="mono small muted">Opens your email app with the message ready to send.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="mono">
+    <span>© <span id="year"></span> Fahim Bin Lokman</span>
+    <span class="muted">psst… ↑ ↑ ↓ ↓ ← → ← → B A</span>
+  </footer>
+
+  <!-- App detail -->
+  <div id="modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="m-title" hidden>
+    <div class="modal-card">
+      <button class="close chip" aria-label="Close" data-sfx>✕</button>
+      <div class="m-media"><div class="m-shots"></div><div class="m-thumbs"></div></div>
+      <div class="m-info">
+        <div class="m-kind mono"></div>
+        <h3 id="m-title"></h3>
+        <p class="m-pitch"></p>
+        <div class="m-meta"></div>
+        <div class="m-actions"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Achievements -->
+  <div id="trophy-panel" class="modal" role="dialog" aria-modal="true" aria-label="Achievements" hidden>
+    <div class="modal-card small">
+      <button class="close chip" aria-label="Close" data-sfx>✕</button>
+      <h3 class="mono">ACHIEVEMENTS</h3>
+      <ul id="trophy-list" class="trophy-list"></ul>
+    </div>
+  </div>
+
+  <!-- Bug Hunt -->
+  <div id="game" hidden>
+    <canvas id="game-canvas"></canvas>
+    <div class="game-hud mono"><span>SCORE <b id="g-score">0</b></span><span>COMBO <b id="g-combo">x1</b></span><span>TIME <b id="g-time">30</b></span><span>BEST <b id="g-best">0</b></span><button class="chip" id="g-quit">ESC ✕</button></div>
+    <div class="game-msg" id="g-msg"></div>
+  </div>
+
+  <div id="toasts" aria-live="polite"></div>
+  <script src="main.js"></script>
+</body>
+</html>
