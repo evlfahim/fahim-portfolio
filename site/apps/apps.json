@@ -1,8 +1,34 @@
 {
  "agent": "Sentry",
- "updated": "2026-11-29T18:23:45Z",
- "count": 39,
+ "updated": "2026-11-29T19:21:58Z",
+ "count": 40,
  "apps": [
+  {
+   "slug": "inboxlens",
+   "name": "InboxLens",
+   "pitch": "A local-first triage inbox that unifies email, notes, and web clippings into one searchable queue with one-click archive and export, so nothing leaves your machine.",
+   "kind": "tool",
+   "kindName": "Desktop tool",
+   "tags": [
+    "desktop",
+    "productivity",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-11-29T19:21:58Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/inboxlens/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/inboxlens/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": ""
+  },
   {
    "slug": "readingroom",
    "name": "ReadingRoom",
