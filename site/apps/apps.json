@@ -1,0 +1,719 @@
+{
+ "agent": "Sentry",
+ "updated": "2026-11-29T16:12:40Z",
+ "count": 36,
+ "apps": [
+  {
+   "slug": "linkvault",
+   "name": "LinkVault",
+   "pitch": "A local-first vault that saves web pages as readable offline files and links highlights, notes and pages together with backlinks, so your reading becomes a connected knowledge base instead of a URL list.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "obsidian",
+    "productivity",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-11-29T16:12:40Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/linkvault/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/linkvault/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": ""
+  },
+  {
+   "slug": "sessionledger",
+   "name": "SessionLedger",
+   "pitch": "A local-first, searchable timeline that links every AI coding session's prompts, diffs, test results, and commits into one queryable record — not just a transcript dump.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "productivity",
+    "vscode",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-11-29T15:36:58Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/sessionledger/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/sessionledger/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": ""
+  },
+  {
+   "slug": "driftwood",
+   "name": "Driftwood",
+   "pitch": "A browser idle/survival game where you pilot a drifting raft, harvest salvage from the sea, and repel escalating waves of raiders — combining idle progression with a real-time survival pressure loop.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-11-26T15:51:57Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/driftwood/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/driftwood/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": ""
+  },
+  {
+   "slug": "echocards",
+   "name": "EchoCards",
+   "pitch": "A local-first memory game where each round replays a past decision as a card scene and you choose what to keep, turning recall into the core mechanic rather than trivia.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-11-26T15:21:17Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/echocards/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/echocards/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": ""
+  },
+  {
+   "slug": "name-4",
+   "name": "HexDrift",
+   "pitch": "A seeded, procedurally generated hex-grid island where you route water, power, and food to settlements while weather, drought, and decay pressure you to adapt — logistics and survival in one loop.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 7,
+   "finished": "2026-11-26T14:56:23Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/name-4/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/name-4/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": ""
+  },
+  {
+   "slug": "stackline",
+   "name": "Stackline",
+   "pitch": "A browser stacker where every day is a deterministic seeded run with one undo and a local leaderboard, so players compare the same challenge instead of random luck.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-11-26T14:12:12Z",
+   "kept": false,
+   "images": [],
+   "repo": ""
+  },
+  {
+   "slug": "notediff",
+   "name": "NoteDiff",
+   "pitch": "A local-first side-by-side Markdown diff that explains structural changes in plain prose and exports clean reports, instead of dumping noisy line-level git diffs.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "obsidian",
+    "productivity",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-11-26T13:48:11Z",
+   "kept": false,
+   "images": [],
+   "repo": ""
+  },
+  {
+   "slug": "brief",
+   "name": "Brief",
+   "pitch": "A local-first weekly review app that auto-pulls git commits, calendar events and focus logs into one structured review, so you spend minutes reflecting instead of reconstructing the week by hand.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "productivity",
+    "vscode",
+    "web"
+   ],
+   "score": 7,
+   "finished": "2026-11-26T13:06:42Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/brief/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/brief/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": ""
+  },
+  {
+   "slug": "name-3",
+   "name": "SnippetShelf",
+   "pitch": "A local-first snippet manager that tracks what you actually reuse, with placeholders, tags and one-click insert into VS Code and Obsidian.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "productivity",
+    "vscode",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-11-26T12:07:03Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/name-3/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/name-3/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": ""
+  },
+  {
+   "slug": "envdiff",
+   "name": "EnvDiff",
+   "pitch": "A local-first CLI and VS Code extension that compares .env files across projects and environments, flags missing/mismatched keys by key name (never values), and exports a safe redacted report.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "devtools",
+    "vscode",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-11-26T11:25:37Z",
+   "kept": false,
+   "images": [],
+   "repo": ""
+  },
+  {
+   "slug": "focustrail",
+   "name": "FocusTrail",
+   "pitch": "A local-first Pomodoro recorder that turns focus logs into a shareable weekly narrative of outcomes (what you did, not just minutes), with a thin VS Code extension and web dashboard over a shared core.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "productivity",
+    "vscode",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-11-26T10:42:22Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/focustrail/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/focustrail/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": ""
+  },
+  {
+   "slug": "name-2",
+   "name": "DrawTogether",
+   "pitch": "DrawTogether is a browser-based real-time multiplayer drawing game where friends guess a prompt from live strokes, with smooth canvas sync, chat, and speed-based round scoring — a polished, self-hostable social creative play tool.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 7,
+   "finished": "2026-11-26T09:10:37Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/name-2/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/name-2/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": ""
+  },
+  {
+   "slug": "rogueascii",
+   "name": "RogueASCII",
+   "pitch": "A zero-dependency terminal roguelike where procedural dungeons, permadeath, and a built-in map editor run instantly from one Node command.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "desktop",
+    "game"
+   ],
+   "score": 8,
+   "finished": "2026-11-26T08:17:29Z",
+   "kept": false,
+   "images": [],
+   "repo": ""
+  },
+  {
+   "slug": "name",
+   "name": "PortPilot",
+   "pitch": "A local-first tunnel manager that discovers running dev servers, exposes them via secure shareable links, logs access, and resolves port conflicts — with a VS Code extension on top of a reusable core.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "desktop",
+    "vscode"
+   ],
+   "score": 8,
+   "finished": "2026-11-26T07:41:35Z",
+   "kept": false,
+   "images": [],
+   "repo": ""
+  },
+  {
+   "slug": "agendanote",
+   "name": "AgendaNote",
+   "pitch": "An offline desktop/web app that turns your calendar into a living documentation system: events auto-spawn linked notes, voice memos attach to time blocks, and a local LLM drafts meeting summaries from your transcript — all without leaving your machine.",
+   "kind": "tool",
+   "kindName": "Desktop tool",
+   "tags": [
+    "desktop",
+    "web"
+   ],
+   "score": 7,
+   "finished": "2026-11-26T06:21:52Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/agendanote/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/agendanote/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": ""
+  },
+  {
+   "slug": "vaultpress",
+   "name": "VaultPress",
+   "pitch": "A local-first Obsidian publishing engine that turns a vault into a beautiful, searchable static site or PDF with custom themes, auto-generated table of contents, and scheduled exports — built as a reusable core library wrapped in an Obsidian plugin.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "obsidian",
+    "web"
+   ],
+   "score": 7,
+   "finished": "2026-11-26T04:24:49Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/vaultpress/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/vaultpress/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": ""
+  },
+  {
+   "slug": "handshake",
+   "name": "Handshake",
+   "pitch": "A zero-config, privacy-first local Wi-Fi bridge that syncs clipboard, runs allowlisted quick commands, and transfers files between laptop and phone with no accounts, no cloud, and no heavy remote-desktop stack.",
+   "kind": "tool",
+   "kindName": "Desktop tool",
+   "tags": [
+    "desktop",
+    "web"
+   ],
+   "score": 7,
+   "finished": "2026-11-26T03:37:35Z",
+   "kept": false,
+   "images": [],
+   "repo": ""
+  },
+  {
+   "slug": "spriteforge",
+   "name": "SpriteForge",
+   "pitch": "A browser-based sprite sheet generator and animation sequencer that turns raw frames into optimized PNGs plus JSON configs with visual collision box editing, bridging heavy game engines and manual asset prep.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-11-24T20:37:13Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/spriteforge/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/spriteforge/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": ""
+  },
+  {
+   "slug": "diffprompt",
+   "name": "DiffPrompt",
+   "pitch": "DiffPrompt automates prompt engineering by generating LLM prompts from git diffs, tracking context-response pairs, and applying AI suggestions directly to code, eliminating manual context copying.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "vscode",
+    "web"
+   ],
+   "score": 5,
+   "finished": "2026-11-24T19:02:22Z",
+   "kept": false,
+   "images": [],
+   "repo": ""
+  },
+  {
+   "slug": "sentrydeck-engine",
+   "name": "SentryDeck Engine",
+   "pitch": "A zero-config, peer-to-peer browser card game engine with AI bots and a JSON rules format, enabling instant multiplayer without servers or accounts.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": null,
+   "finished": "2026-11-24T07:02:37Z",
+   "kept": false,
+   "images": [],
+   "repo": ""
+  },
+  {
+   "slug": "gridstreak",
+   "name": "GridStreak",
+   "pitch": "A browser-based daily logic puzzle game featuring date-seeded generation, adaptive difficulty, contextual hints, and a persistent streak system, all running offline with zero external dependencies.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-11-24T06:32:31Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/gridstreak/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/gridstreak/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": ""
+  },
+  {
+   "slug": "sentryarena",
+   "name": "SentryArena",
+   "pitch": "A high-performance browser-based top-down shooter featuring a built-in level editor, persistent high scores, and modular bot AI, runnable locally without heavy engine dependencies.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": null,
+   "finished": "2026-11-24T04:55:54Z",
+   "kept": false,
+   "images": [],
+   "repo": ""
+  },
+  {
+   "slug": "sentry-workshop-td",
+   "name": "Sentry Workshop TD",
+   "pitch": "A performant browser tower defense game with 10 levels, adaptive enemy AI, persistent saves, and a modular upgrade system, leveraging React for UI and Canvas 2D for the game loop.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": null,
+   "finished": "2026-11-24T03:02:41Z",
+   "kept": false,
+   "images": [],
+   "repo": ""
+  },
+  {
+   "slug": "sentrysort",
+   "name": "SentrySort",
+   "pitch": "A local, rule-driven desktop organizer that safely moves Downloads files by type, name, and age with instant previews and full undo history.",
+   "kind": "tool",
+   "kindName": "Desktop tool",
+   "tags": [
+    "desktop"
+   ],
+   "score": null,
+   "finished": "2026-11-24T02:02:11Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/sentrysort/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/sentrysort/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": ""
+  },
+  {
+   "slug": "sentry-dep",
+   "name": "sentry-dep",
+   "pitch": "Dependency health checker for Node and Python projects: outdated packages, known risky versions from a local database, licence summary and an upgrade plan.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "plugin",
+    "vscode"
+   ],
+   "score": null,
+   "finished": "2026-11-22T05:47:34Z",
+   "kept": false,
+   "images": [],
+   "repo": ""
+  },
+  {
+   "slug": "sentry-playground",
+   "name": "sentry-playground",
+   "pitch": "Regex and JSON playground: test regexes with live matches and explanations, format and query JSON with JSONPath, convert JSON to TypeScript types.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "plugin",
+    "vscode",
+    "web"
+   ],
+   "score": null,
+   "finished": "2026-11-22T02:31:55Z",
+   "kept": false,
+   "images": [],
+   "repo": ""
+  },
+  {
+   "slug": "sentryannotate",
+   "name": "SentryAnnotate",
+   "pitch": "Screenshot annotation tool: capture, arrows, boxes, blur sensitive parts, numbered steps, copy to clipboard or save.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "desktop",
+    "plugin"
+   ],
+   "score": null,
+   "finished": "2026-11-21T19:42:15Z",
+   "kept": false,
+   "images": [],
+   "repo": "https://github.com/evlfahim/sentryannotate"
+  },
+  {
+   "slug": "sentryledger",
+   "name": "SentryLedger",
+   "pitch": "Personal finance tracker that imports bank CSV files, auto-categorizes spending with editable rules, and shows monthly charts and budgets, all offline.",
+   "kind": "tool",
+   "kindName": "Desktop tool",
+   "tags": [
+    "desktop",
+    "web"
+   ],
+   "score": null,
+   "finished": "2026-11-21T17:41:22Z",
+   "kept": false,
+   "images": [],
+   "repo": "https://github.com/evlfahim/sentryledger"
+  },
+  {
+   "slug": "sentrynet",
+   "name": "SentryNet",
+   "pitch": "Network device scanner for the home LAN: lists devices with names, open ports and response times, saves history and alerts on new devices.",
+   "kind": "tool",
+   "kindName": "Desktop tool",
+   "tags": [
+    "desktop",
+    "web"
+   ],
+   "score": null,
+   "finished": "2026-11-16T12:00:48Z",
+   "kept": false,
+   "images": [],
+   "repo": "https://github.com/evlfahim/sentrynet"
+  },
+  {
+   "slug": "todo-sentry",
+   "name": "todo-sentry",
+   "pitch": "Code TODO and FIXME collector: scans a repo, groups by file and author (git blame), shows age, exports to a markdown task list.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "plugin",
+    "vscode"
+   ],
+   "score": null,
+   "finished": "2026-11-15T23:05:34Z",
+   "kept": false,
+   "images": [],
+   "repo": "https://github.com/evlfahim/todo-sentry"
+  },
+  {
+   "slug": "sentry-api",
+   "name": "sentry-api",
+   "pitch": "REST API client like Postman but local and file-based: collections stored as plain JSON in the repo, environments, request history and response diff.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "plugin",
+    "vscode",
+    "web"
+   ],
+   "score": null,
+   "finished": "2026-11-15T21:20:19Z",
+   "kept": false,
+   "images": [],
+   "repo": "https://github.com/evlfahim/sentry-api"
+  },
+  {
+   "slug": "sentrytimer",
+   "name": "SentryTimer",
+   "pitch": "Project time tracker that detects which git repo you are working in, logs time automatically and makes weekly reports.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "plugin",
+    "vscode"
+   ],
+   "score": null,
+   "finished": "2026-11-15T06:20:21Z",
+   "kept": false,
+   "images": [],
+   "repo": "https://github.com/evlfahim/sentrytimer"
+  },
+  {
+   "slug": "sentryvault",
+   "name": "SentryVault",
+   "pitch": "Offline markdown knowledge base with backlinks, graph view, full-text search and daily notes, reading an existing folder of .md files without changing them.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "obsidian",
+    "plugin",
+    "web"
+   ],
+   "score": null,
+   "finished": "2026-11-11T16:18:55Z",
+   "kept": false,
+   "images": [],
+   "repo": "https://github.com/evlfahim/sentryvault"
+  },
+  {
+   "slug": "sentryscan",
+   "name": "SentryScan",
+   "pitch": "Secret scanner for local folders and git history: finds API keys, tokens and passwords before you push, with a pre-commit hook and a clear report.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "plugin",
+    "vscode"
+   ],
+   "score": null,
+   "finished": "2026-11-11T12:46:46Z",
+   "kept": false,
+   "images": [],
+   "repo": "https://github.com/evlfahim/sentryscan"
+  },
+  {
+   "slug": "sentrydesk",
+   "name": "SentryDesk",
+   "pitch": "Docker container dashboard for the desktop: live CPU/RAM per container, logs with search, one-click restart, compose file viewer, disk space cleanup suggestions.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "desktop",
+    "plugin"
+   ],
+   "score": null,
+   "finished": "2026-11-11T12:24:24Z",
+   "kept": false,
+   "images": [],
+   "repo": "https://github.com/evlfahim/sentrydesk"
+  },
+  {
+   "slug": "promptsentry-workbench",
+   "name": "PromptSentry Workbench",
+   "pitch": "Local LLM prompt workbench: save, version and compare prompts side by side against any OpenAI-compatible endpoint (vLLM, Ollama), with diff of answers, token counts and latency.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "plugin",
+    "vscode",
+    "web"
+   ],
+   "score": null,
+   "finished": "2026-11-11T09:16:08Z",
+   "kept": false,
+   "images": [],
+   "repo": "https://github.com/evlfahim/promptsentry-workbench"
+  }
+ ]
+}
