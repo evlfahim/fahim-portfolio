@@ -42,7 +42,7 @@
    ],
    "score": 8,
    "finished": "2026-11-29T17:42:39Z",
-   "kept": false,
+   "kept": true,
    "images": [
     {
      "src": "apps/ideabox/desktop.jpg",
@@ -68,7 +68,7 @@
    ],
    "score": 8,
    "finished": "2026-11-29T17:17:19Z",
-   "kept": false,
+   "kept": true,
    "images": [
     {
      "src": "apps/habitledger/desktop.jpg",
