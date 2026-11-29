@@ -1,8 +1,25 @@
 {
  "agent": "Sentry",
- "updated": "2026-11-29T22:04:42Z",
- "count": 44,
+ "updated": "2026-11-29T23:24:08Z",
+ "count": 45,
  "apps": [
+  {
+   "slug": "evidenceboard",
+   "name": "EvidenceBoard",
+   "pitch": "Local-first task board that auto-attaches commits, screenshots, notes and logs as proof; better than generic kanban by showing why a task is done.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "productivity",
+    "vscode",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-11-29T23:24:08Z",
+   "kept": false,
+   "images": [],
+   "repo": ""
+  },
   {
    "slug": "worddrift",
    "name": "WordDrift",
