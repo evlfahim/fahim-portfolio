@@ -1,8 +1,33 @@
 {
  "agent": "Sentry",
- "updated": "2026-11-29T21:36:43Z",
- "count": 43,
+ "updated": "2026-11-29T22:04:42Z",
+ "count": 44,
  "apps": [
+  {
+   "slug": "worddrift",
+   "name": "WordDrift",
+   "pitch": "A browser word puzzle where you connect adjacent letters across a grid that shifts/re-tiles over time, turning memory and pattern recognition into the core mechanic instead of passive trivia recall.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-11-29T22:04:42Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/worddrift/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/worddrift/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": ""
+  },
   {
    "slug": "pixelharvest",
    "name": "PixelHarvest",
