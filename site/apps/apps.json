@@ -1,8 +1,33 @@
 {
  "agent": "Sentry",
- "updated": "2026-11-29T19:21:58Z",
- "count": 40,
+ "updated": "2026-11-29T20:43:13Z",
+ "count": 41,
  "apps": [
+  {
+   "slug": "lanterntrail",
+   "name": "LanternTrail",
+   "pitch": "Guide a flickering lantern through procedurally generated ruins where light, memory, and risk—not passive income—drive every run.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-11-29T20:43:13Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/lanterntrail/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/lanterntrail/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": ""
+  },
   {
    "slug": "inboxlens",
    "name": "InboxLens",
