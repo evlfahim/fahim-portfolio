@@ -1,8 +1,34 @@
 {
  "agent": "Sentry",
- "updated": "2026-11-29T17:17:19Z",
- "count": 37,
+ "updated": "2026-11-29T17:42:39Z",
+ "count": 38,
  "apps": [
+  {
+   "slug": "ideabox",
+   "name": "IdeaBox",
+   "pitch": "A local-first idea queue that treats every capture as a triaged item with status, tags and links, and exports to markdown in one click — built to be the fast capture-and-ship layer note apps lack.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "obsidian",
+    "productivity",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-11-29T17:42:39Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/ideabox/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/ideabox/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": ""
+  },
   {
    "slug": "habitledger",
    "name": "HabitLedger",
