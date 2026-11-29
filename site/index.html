@@ -151,7 +151,7 @@
             <p><span class="p">$</span> locate fahim</p>
             <p class="out">📍 Abu Dhabi, UAE</p>
             <p><span class="p">$</span> contact --list</p>
-            <p class="out">✉ <button class="link copy" data-copy="evlfahim@gmail.com" data-sfx>evlfahim@gmail.com</button> <small>(click to copy)</small></p>
+            <p class="out">✉ <button class="link copy" data-copy="fahim.lokman@cyberc-tech.com" data-sfx>fahim.lokman@cyberc-tech.com</button> <small>(click to copy)</small></p>
             <p class="out">☎ <a href="tel:+971564206942" class="link">+971 56 420 6942</a></p>
             <p class="out socials">
               <a href="https://github.com/evlfahim" target="_blank" rel="noopener" class="link">github</a> ·
@@ -161,13 +161,15 @@
             </p>
           </div>
         </div>
-        <form id="contact" class="panel reveal">
+        <form id="contact" class="panel reveal" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="contact">
+          <p hidden><label>Leave this empty<input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
           <h3 class="mono small">TRANSMIT MESSAGE</h3>
           <label>Callsign<input name="name" required placeholder="Your name"></label>
           <label>Return frequency<input name="email" type="email" required placeholder="you@example.com"></label>
           <label>Message<textarea name="message" rows="5" required placeholder="Let's build something…"></textarea></label>
           <button class="btn primary" type="submit" data-sfx>⟶ Transmit</button>
-          <p class="mono small muted">Opens your email app with the message ready to send.</p>
+          <p id="contact-status" class="mono small muted" aria-live="polite">Goes straight to my inbox. I usually reply within a day.</p>
         </form>
       </div>
     </section>

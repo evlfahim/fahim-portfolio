@@ -427,12 +427,22 @@ $$(".copy").forEach((b) => b.addEventListener("click", async () => {
   catch (e) { location.href = "mailto:" + b.dataset.copy; }
   Trophies.unlock("handshake");
 }));
-$("#contact").addEventListener("submit", (e) => {
+// Netlify Forms delivers the message to my inbox; if forms aren't switched on yet, fall back to the visitor's email app.
+const MY_EMAIL = "fahim.lokman@cyberc-tech.com";
+$("#contact").addEventListener("submit", async (e) => {
   e.preventDefault();
-  const f = new FormData(e.target);
-  const body = `${f.get("message")}\n\n— ${f.get("name")} (${f.get("email")})`;
-  location.href = `mailto:evlfahim@gmail.com?subject=${encodeURIComponent("Portfolio: message from " + f.get("name"))}&body=${encodeURIComponent(body)}`;
-  toast(`<span class="ico">📡</span><div><small>TRANSMITTING</small><b>Your email app is opening</b></div>`, true);
+  const form = e.target, f = new FormData(form), button = $("button[type=submit]", form), status = $("#contact-status");
+  button.disabled = true; button.textContent = "⟶ Transmitting…";
+  try {
+    const r = await fetch("/", { method: "POST", headers: { "Content-Type": "application/x-www-form-urlencoded" }, body: new URLSearchParams(f).toString() });
+    if (!r.ok) throw new Error("forms off");
+    form.reset(); status.textContent = "✓ Message received. I'll get back to you soon.";
+    toast(`<span class="ico">📡</span><div><small>TRANSMISSION COMPLETE</small><b>Message delivered</b></div>`, true); SFX.win();
+  } catch (err) {
+    const body = `${f.get("message")}\n\n— ${f.get("name")} (${f.get("email")})`;
+    location.href = `mailto:${MY_EMAIL}?subject=${encodeURIComponent("Portfolio: message from " + f.get("name"))}&body=${encodeURIComponent(body)}`;
+    status.textContent = "Your email app is opening with the message ready to send.";
+  } finally { button.disabled = false; button.textContent = "⟶ Transmit"; }
 });
 
 // ------------------------------------------------------------------ custom cursor (mouse only)
