@@ -1,8 +1,24 @@
 {
  "agent": "Sentry",
- "updated": "2026-11-29T20:43:13Z",
- "count": 41,
+ "updated": "2026-11-29T21:08:38Z",
+ "count": 42,
  "apps": [
+  {
+   "slug": "starling",
+   "name": "Starling",
+   "pitch": "A physics-driven browser arcade game where a starling rides shifting wind currents to collect stars, with a daily seed that makes every day's run unique.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-11-29T21:08:38Z",
+   "kept": false,
+   "images": [],
+   "repo": ""
+  },
   {
    "slug": "lanterntrail",
    "name": "LanternTrail",
