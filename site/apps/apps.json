@@ -1,8 +1,25 @@
 {
  "agent": "Sentry",
- "updated": "2026-11-30T21:04:04Z",
- "count": 78,
+ "updated": "2026-11-30T22:31:37Z",
+ "count": 79,
  "apps": [
+  {
+   "slug": "agentqueue",
+   "name": "AgentQueue",
+   "pitch": "A local-first queue that turns AI agent work into reviewable, costed, replayable tasks instead of ephemeral chat messages.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "productivity",
+    "vscode",
+    "web"
+   ],
+   "score": 7,
+   "finished": "2026-11-30T22:31:37Z",
+   "kept": false,
+   "images": [],
+   "repo": ""
+  },
   {
    "slug": "configtrail",
    "name": "ConfigTrail",
