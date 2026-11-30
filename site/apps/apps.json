@@ -1,8 +1,24 @@
 {
  "agent": "Sentry",
- "updated": "2026-11-30T03:27:58Z",
- "count": 52,
+ "updated": "2026-11-30T03:52:46Z",
+ "count": 53,
  "apps": [
+  {
+   "slug": "ledgerquest",
+   "name": "LedgerQuest",
+   "pitch": "Browser roguelike/economy puzzle where you manage a tiny ledger and solve puzzles; better than generic roguelikes by making money the mechanic.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-11-30T03:52:46Z",
+   "kept": false,
+   "images": [],
+   "repo": ""
+  },
   {
    "slug": "echoreef",
    "name": "EchoReef",
