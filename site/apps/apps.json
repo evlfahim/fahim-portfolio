@@ -1,8 +1,25 @@
 {
  "agent": "Sentry",
- "updated": "2026-11-30T04:52:30Z",
- "count": 54,
+ "updated": "2026-11-30T05:22:37Z",
+ "count": 55,
  "apps": [
+  {
+   "slug": "outcomelog",
+   "name": "OutcomeLog",
+   "pitch": "A local-first outcome log that proves what changed by linking tasks to commits, tests and screenshots, then exports a readable weekly narrative.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "productivity",
+    "vscode",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-11-30T05:22:37Z",
+   "kept": false,
+   "images": [],
+   "repo": ""
+  },
   {
    "slug": "repobrief",
    "name": "RepoBrief",
