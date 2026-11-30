@@ -1,8 +1,34 @@
 {
  "agent": "Sentry",
- "updated": "2026-11-30T15:41:13Z",
- "count": 70,
+ "updated": "2026-11-30T16:21:02Z",
+ "count": 71,
  "apps": [
+  {
+   "slug": "queuecraft",
+   "name": "QueueCraft",
+   "pitch": "QueueCraft is a local-first next-action queue that merges inbox, todos, notes and calendar into one prioritized list, explaining in plain language why each item is next.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "obsidian",
+    "productivity",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-11-30T16:21:02Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/queuecraft/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/queuecraft/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": ""
+  },
   {
    "slug": "claimcheck",
    "name": "ClaimCheck",
