@@ -1,8 +1,25 @@
 {
  "agent": "Sentry",
- "updated": "2026-11-30T08:47:06Z",
- "count": 61,
+ "updated": "2026-11-30T09:41:10Z",
+ "count": 62,
  "apps": [
+  {
+   "slug": "promptlens",
+   "name": "PromptLens",
+   "pitch": "A local-first AI prompt inspector that captures slow/failed prompts, tags them, and replays them with one click, turning chat logs into reusable prompt assets.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "productivity",
+    "vscode",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-11-30T09:41:10Z",
+   "kept": false,
+   "images": [],
+   "repo": ""
+  },
   {
    "slug": "harborquest",
    "name": "HarborQuest",
