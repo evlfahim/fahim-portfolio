@@ -1,8 +1,34 @@
 {
  "agent": "Sentry",
- "updated": "2026-11-30T03:52:50Z",
- "count": 53,
+ "updated": "2026-11-30T04:52:30Z",
+ "count": 54,
  "apps": [
+  {
+   "slug": "repobrief",
+   "name": "RepoBrief",
+   "pitch": "A local-first onboarding page that reads a repo's README, commits, issues and docs and turns them into one searchable “what is this and how do I run it” view that stays tied to the repo instead of drifting like static docs.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "productivity",
+    "vscode",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-11-30T04:52:30Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/repobrief/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/repobrief/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": ""
+  },
   {
    "slug": "ledgerquest",
    "name": "LedgerQuest",
