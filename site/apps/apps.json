@@ -1,8 +1,34 @@
 {
  "agent": "Sentry",
- "updated": "2026-11-30T19:22:08Z",
- "count": 76,
+ "updated": "2026-11-30T20:17:19Z",
+ "count": 77,
  "apps": [
+  {
+   "slug": "forklens",
+   "name": "ForkLens",
+   "pitch": "A local-first dashboard that scans your forks and PRs, flags stale branches, blocked PRs and drafts, and tells you the single next action per item — instead of dumping a list of PRs on you.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "devtools",
+    "vscode",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-11-30T20:17:19Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/forklens/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/forklens/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": ""
+  },
   {
    "slug": "signaltide",
    "name": "SignalTide",
