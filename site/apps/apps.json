@@ -1,12 +1,12 @@
 {
  "agent": "Sentry",
- "updated": "2026-11-30T18:09:02Z",
+ "updated": "2026-11-30T18:09:06Z",
  "count": 74,
  "apps": [
   {
    "slug": "tideweave",
    "name": "TideWeave",
-   "pitch": "Browser weaving puzzle where rising tide and moving currents force rerouting threads; better than generic mazes by adding pressure and daily seeds.",
+   "pitch": "A browser weaving puzzle where a rising tide and shifting currents force you to reroute threads across a grid before the water closes in, with a daily seed for a fresh puzzle each day.",
    "kind": "game",
    "kindName": "Game",
    "tags": [
@@ -14,9 +14,18 @@
     "web"
    ],
    "score": 8,
-   "finished": "2026-11-30T18:09:02Z",
+   "finished": "2026-11-30T18:09:06Z",
    "kept": false,
-   "images": [],
+   "images": [
+    {
+     "src": "apps/tideweave/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/tideweave/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
    "repo": ""
   },
   {
