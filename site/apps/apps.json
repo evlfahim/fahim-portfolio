@@ -1,8 +1,33 @@
 {
  "agent": "Sentry",
- "updated": "2026-11-30T08:13:29Z",
- "count": 60,
+ "updated": "2026-11-30T08:47:06Z",
+ "count": 61,
  "apps": [
+  {
+   "slug": "harborquest",
+   "name": "HarborQuest",
+   "pitch": "A browser roguelike/economy puzzle where every run is a tiny harbor you manage—docking ships, pricing cargo, and solving puzzles—with money as the core mechanic that drives every decision.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-11-30T08:47:06Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/harborquest/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/harborquest/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": ""
+  },
   {
    "slug": "runepath",
    "name": "RunePath",
