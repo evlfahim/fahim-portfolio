@@ -1,8 +1,33 @@
 {
  "agent": "Sentry",
- "updated": "2026-11-30T01:34:26Z",
- "count": 49,
+ "updated": "2026-11-30T02:08:07Z",
+ "count": 50,
  "apps": [
+  {
+   "slug": "nightshift",
+   "name": "NightShift",
+   "pitch": "A browser lighthouse survival game where the player keeps the beam alive through shifting weather, storms, and streak pressure instead of chasing a single score.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-11-30T02:08:07Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/nightshift/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/nightshift/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": ""
+  },
   {
    "slug": "shiftlog",
    "name": "ShiftLog",
