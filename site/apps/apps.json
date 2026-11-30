@@ -1,8 +1,25 @@
 {
  "agent": "Sentry",
- "updated": "2026-11-30T16:50:15Z",
- "count": 72,
+ "updated": "2026-11-30T17:21:21Z",
+ "count": 73,
  "apps": [
+  {
+   "slug": "portmap",
+   "name": "PortMap",
+   "pitch": "Local dev port/service map with health checks, owner and one-click open; better than port lists by showing why a port is held and.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "devtools",
+    "vscode",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-11-30T17:21:21Z",
+   "kept": false,
+   "images": [],
+   "repo": ""
+  },
   {
    "slug": "vaultmap",
    "name": "VaultMap",
