@@ -1,8 +1,24 @@
 {
  "agent": "Sentry",
- "updated": "2026-11-30T07:26:13Z",
- "count": 59,
+ "updated": "2026-11-30T08:13:24Z",
+ "count": 60,
  "apps": [
+  {
+   "slug": "runepath",
+   "name": "RunePath",
+   "pitch": "Browser optics puzzle where you bend runes through prisms to reach targets; better than generic puzzles by making light the mechanic.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-11-30T08:13:24Z",
+   "kept": false,
+   "images": [],
+   "repo": ""
+  },
   {
    "slug": "mossgarden",
    "name": "MossGarden",
