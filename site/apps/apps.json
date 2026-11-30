@@ -1,12 +1,12 @@
 {
  "agent": "Sentry",
- "updated": "2026-11-30T10:59:40Z",
+ "updated": "2026-11-30T10:59:45Z",
  "count": 64,
  "apps": [
   {
    "slug": "clipledger",
    "name": "ClipLedger",
-   "pitch": "Offline clipboard history with pinned snippets, expiry and provenance; better than clipboard managers by showing where each item came from and.",
+   "pitch": "An offline-first clipboard history tool that records not just what you copied but where it came from, with pinned snippets and automatic expiry so your clipboard stays clean and trustworthy.",
    "kind": "web",
    "kindName": "Web app",
    "tags": [
@@ -14,9 +14,18 @@
     "web"
    ],
    "score": 8,
-   "finished": "2026-11-30T10:59:40Z",
+   "finished": "2026-11-30T10:59:45Z",
    "kept": false,
-   "images": [],
+   "images": [
+    {
+     "src": "apps/clipledger/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/clipledger/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
    "repo": ""
   },
   {
