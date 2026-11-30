@@ -1,12 +1,12 @@
 {
  "agent": "Sentry",
- "updated": "2026-11-30T03:52:46Z",
+ "updated": "2026-11-30T03:52:50Z",
  "count": 53,
  "apps": [
   {
    "slug": "ledgerquest",
    "name": "LedgerQuest",
-   "pitch": "Browser roguelike/economy puzzle where you manage a tiny ledger and solve puzzles; better than generic roguelikes by making money the mechanic.",
+   "pitch": "A browser roguelike where every run is an economy puzzle: spend, save, borrow, and renegotiate to survive escalating debt.",
    "kind": "game",
    "kindName": "Game",
    "tags": [
@@ -14,9 +14,18 @@
     "web"
    ],
    "score": 8,
-   "finished": "2026-11-30T03:52:46Z",
+   "finished": "2026-11-30T03:52:50Z",
    "kept": false,
-   "images": [],
+   "images": [
+    {
+     "src": "apps/ledgerquest/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/ledgerquest/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
    "repo": ""
   },
   {
