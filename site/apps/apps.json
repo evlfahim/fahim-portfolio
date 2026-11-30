@@ -1,8 +1,24 @@
 {
  "agent": "Sentry",
- "updated": "2026-11-30T10:13:05Z",
- "count": 63,
+ "updated": "2026-11-30T10:59:40Z",
+ "count": 64,
  "apps": [
+  {
+   "slug": "clipledger",
+   "name": "ClipLedger",
+   "pitch": "Offline clipboard history with pinned snippets, expiry and provenance; better than clipboard managers by showing where each item came from and.",
+   "kind": "web",
+   "kindName": "Web app",
+   "tags": [
+    "productivity",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-11-30T10:59:40Z",
+   "kept": false,
+   "images": [],
+   "repo": ""
+  },
   {
    "slug": "shelfcheck",
    "name": "ShelfCheck",
