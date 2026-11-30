@@ -1,8 +1,34 @@
 {
  "agent": "Sentry",
- "updated": "2026-11-30T22:31:37Z",
- "count": 79,
+ "updated": "2026-11-30T23:07:15Z",
+ "count": 80,
  "apps": [
+  {
+   "slug": "docpilot",
+   "name": "DocPilot",
+   "pitch": "DocPilot scans a repo's README/docs/code, flags stale claims (outdated commands, removed symbols, drifted versions), and proposes one-click edits you can apply or dismiss.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "devtools",
+    "obsidian",
+    "web"
+   ],
+   "score": 7,
+   "finished": "2026-11-30T23:07:15Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/docpilot/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/docpilot/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": ""
+  },
   {
    "slug": "agentqueue",
    "name": "AgentQueue",
