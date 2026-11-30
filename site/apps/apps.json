@@ -1,8 +1,25 @@
 {
  "agent": "Sentry",
- "updated": "2026-11-30T05:22:37Z",
- "count": 55,
+ "updated": "2026-11-30T06:12:19Z",
+ "count": 56,
  "apps": [
+  {
+   "slug": "docdrift",
+   "name": "DocDrift",
+   "pitch": "A local-first docs drift checker that verifies README/docs claims against the actual code, CLI help, env vars, and OpenAPI spec, with one engine shared by a CLI, a GitHub Action, and a VS Code plugin.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "devtools",
+    "vscode",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-11-30T06:12:19Z",
+   "kept": false,
+   "images": [],
+   "repo": ""
+  },
   {
    "slug": "outcomelog",
    "name": "OutcomeLog",
