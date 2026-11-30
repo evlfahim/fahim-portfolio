@@ -1,8 +1,25 @@
 {
  "agent": "Sentry",
- "updated": "2026-11-30T20:17:19Z",
- "count": 77,
+ "updated": "2026-11-30T21:04:04Z",
+ "count": 78,
  "apps": [
+  {
+   "slug": "configtrail",
+   "name": "ConfigTrail",
+   "pitch": "A local-first CLI and VS Code extension that diffs your .env files, package.json scripts, CI workflows and feature flags against a pinned baseline and each other, flagging drift and inconsistencies while never printing secret values.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "devtools",
+    "vscode",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-11-30T21:04:04Z",
+   "kept": false,
+   "images": [],
+   "repo": ""
+  },
   {
    "slug": "forklens",
    "name": "ForkLens",
