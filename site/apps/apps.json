@@ -1,8 +1,33 @@
 {
  "agent": "Sentry",
- "updated": "2026-11-30T02:54:30Z",
- "count": 51,
+ "updated": "2026-11-30T03:27:58Z",
+ "count": 52,
  "apps": [
+  {
+   "slug": "echoreef",
+   "name": "EchoReef",
+   "pitch": "A browser idle/survival reef-tending game where passive growth is constantly threatened by shifting currents, tides, and stamina pressure.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-11-30T03:27:58Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/echoreef/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/echoreef/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": ""
+  },
   {
    "slug": "prismpath",
    "name": "PrismPath",
