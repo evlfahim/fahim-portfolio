@@ -1,8 +1,33 @@
 {
  "agent": "Sentry",
- "updated": "2026-11-30T06:55:42Z",
- "count": 58,
+ "updated": "2026-11-30T07:26:13Z",
+ "count": 59,
  "apps": [
+  {
+   "slug": "mossgarden",
+   "name": "MossGarden",
+   "pitch": "A browser idle/survival garden where visible plant growth, pest waves, and drought/blight pressure turn passive idle play into a tense tending loop.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-11-30T07:26:13Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/mossgarden/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/mossgarden/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": ""
+  },
   {
    "slug": "emberdrift",
    "name": "EmberDrift",
