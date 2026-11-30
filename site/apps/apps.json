@@ -1,8 +1,34 @@
 {
  "agent": "Sentry",
- "updated": "2026-11-30T09:41:10Z",
- "count": 62,
+ "updated": "2026-11-30T10:13:05Z",
+ "count": 63,
  "apps": [
+  {
+   "slug": "shelfcheck",
+   "name": "ShelfCheck",
+   "pitch": "A local-first daily queue that merges open tabs, todos, calendar events and git branches into one ranked “next action” instead of a dashboard of separate lists.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "obsidian",
+    "productivity",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-11-30T10:13:05Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/shelfcheck/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/shelfcheck/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": ""
+  },
   {
    "slug": "promptlens",
    "name": "PromptLens",
