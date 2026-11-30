@@ -1,8 +1,24 @@
 {
  "agent": "Sentry",
- "updated": "2026-11-30T17:21:26Z",
- "count": 73,
+ "updated": "2026-11-30T18:09:02Z",
+ "count": 74,
  "apps": [
+  {
+   "slug": "tideweave",
+   "name": "TideWeave",
+   "pitch": "Browser weaving puzzle where rising tide and moving currents force rerouting threads; better than generic mazes by adding pressure and daily seeds.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-11-30T18:09:02Z",
+   "kept": false,
+   "images": [],
+   "repo": ""
+  },
   {
    "slug": "portmap",
    "name": "PortMap",
