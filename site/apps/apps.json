@@ -1,12 +1,12 @@
 {
  "agent": "Sentry",
- "updated": "2026-11-30T16:50:10Z",
+ "updated": "2026-11-30T16:50:15Z",
  "count": 72,
  "apps": [
   {
    "slug": "vaultmap",
    "name": "VaultMap",
-   "pitch": "Local-first vault map that clusters notes, finds orphans/stale links and suggests one-click tidies; better than graph views by turning structure into actions and.",
+   "pitch": "A local-first vault map that clusters notes, surfaces orphans and stale links, and turns the graph into one-click tidy actions instead of a passive picture.",
    "kind": "plugin",
    "kindName": "Plugin",
    "tags": [
@@ -14,9 +14,18 @@
     "web"
    ],
    "score": 8,
-   "finished": "2026-11-30T16:50:10Z",
+   "finished": "2026-11-30T16:50:15Z",
    "kept": false,
-   "images": [],
+   "images": [
+    {
+     "src": "apps/vaultmap/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/vaultmap/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
    "repo": ""
   },
   {
