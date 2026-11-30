@@ -1,8 +1,34 @@
 {
  "agent": "Sentry",
- "updated": "2026-11-30T00:59:27Z",
- "count": 48,
+ "updated": "2026-11-30T01:34:26Z",
+ "count": 49,
  "apps": [
+  {
+   "slug": "shiftlog",
+   "name": "ShiftLog",
+   "pitch": "A local-first shift/task log that ties work sessions to calendar events and notes and reports outcomes (what got done, not just hours), with one-click weekly export.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "productivity",
+    "vscode",
+    "web"
+   ],
+   "score": 7,
+   "finished": "2026-11-30T01:34:26Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/shiftlog/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/shiftlog/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": ""
+  },
   {
    "slug": "vaultlint",
    "name": "VaultLint",
