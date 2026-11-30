@@ -1,8 +1,33 @@
 {
  "agent": "Sentry",
- "updated": "2026-11-30T06:12:19Z",
- "count": 56,
+ "updated": "2026-11-30T06:39:39Z",
+ "count": 57,
  "apps": [
+  {
+   "slug": "tidetower",
+   "name": "TideTower",
+   "pitch": "A browser tower defense where tide pressure and upgradeable buoys shape the waves, with a daily seed that makes every run a fresh, shareable puzzle.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-11-30T06:39:39Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/tidetower/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/tidetower/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": ""
+  },
   {
    "slug": "docdrift",
    "name": "DocDrift",
