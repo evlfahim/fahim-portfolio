@@ -1,8 +1,24 @@
 {
  "agent": "Sentry",
- "updated": "2026-11-30T13:47:08Z",
- "count": 68,
+ "updated": "2026-11-30T14:31:15Z",
+ "count": 69,
  "apps": [
+  {
+   "slug": "papertrail",
+   "name": "PaperTrail",
+   "pitch": "PaperTrail is a browser idle/survival game where you trace a glowing paper trail through a maze that reshuffles as you play, forcing memory and pattern recognition instead of passive number-ticking.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-11-30T14:31:15Z",
+   "kept": false,
+   "images": [],
+   "repo": ""
+  },
   {
    "slug": "clockworktide",
    "name": "ClockworkTide",
