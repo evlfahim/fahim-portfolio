@@ -1,8 +1,24 @@
 {
  "agent": "Sentry",
- "updated": "2026-11-30T06:39:39Z",
- "count": 57,
+ "updated": "2026-11-30T06:55:42Z",
+ "count": 58,
  "apps": [
+  {
+   "slug": "emberdrift",
+   "name": "EmberDrift",
+   "pitch": "A seeded browser atmospheric exploration where a tiny spark survives procedural caves by managing light, visibility, and momentum rather than by passive idle ticks.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 7,
+   "finished": "2026-11-30T06:55:42Z",
+   "kept": false,
+   "images": [],
+   "repo": ""
+  },
   {
    "slug": "tidetower",
    "name": "TideTower",
