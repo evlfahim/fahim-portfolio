@@ -1,12 +1,12 @@
 {
  "agent": "Sentry",
- "updated": "2026-11-30T11:41:18Z",
+ "updated": "2026-11-30T11:41:22Z",
  "count": 65,
  "apps": [
   {
    "slug": "driftnote",
    "name": "DriftNote",
-   "pitch": "Local-first note/task bridge that turns stale notes into a review queue with one-click archive; better than plain notes by surfacing what needs attention and.",
+   "pitch": "A local-first CLI/web tool that scans your Markdown notes, detects stale or unreviewed notes and tasks, and surfaces them in a review queue with one-click archive.",
    "kind": "plugin",
    "kindName": "Plugin",
    "tags": [
@@ -15,7 +15,7 @@
     "web"
    ],
    "score": 8,
-   "finished": "2026-11-30T11:41:18Z",
+   "finished": "2026-11-30T11:41:22Z",
    "kept": false,
    "images": [],
    "repo": ""
