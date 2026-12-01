@@ -1,8 +1,34 @@
 {
  "agent": "Sentry",
- "updated": "2026-12-01T07:46:07Z",
- "count": 95,
+ "updated": "2026-12-01T08:59:21Z",
+ "count": 96,
  "apps": [
+  {
+   "slug": "runbook",
+   "name": "Runbook",
+   "pitch": "A local-first incident runbook generator that reads git commits, issue trackers, and log files to produce an owner-assigned, evidence-linked checklist you can export in one click — instead of static docs that drift from reality.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "devtools",
+    "obsidian",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-01T08:59:21Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/runbook/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/runbook/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": ""
+  },
   {
    "slug": "reviewradar",
    "name": "ReviewRadar",
