@@ -1,8 +1,25 @@
 {
  "agent": "Sentry",
- "updated": "2026-12-01T12:29:43Z",
- "count": 102,
+ "updated": "2026-12-01T13:06:38Z",
+ "count": 103,
  "apps": [
+  {
+   "slug": "harnessmap",
+   "name": "HarnessMap",
+   "pitch": "Local-first map of AI coding-agent harnesses showing models, tools, prompts, permissions and costs with diffs and rollback, better than settings dumps by explaining why each setting exists.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "devtools",
+    "vscode",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-01T13:06:38Z",
+   "kept": false,
+   "images": [],
+   "repo": ""
+  },
   {
    "slug": "localizelab",
    "name": "LocalizeLab",
