@@ -1,8 +1,25 @@
 {
  "agent": "Sentry",
- "updated": "2026-12-01T13:59:57Z",
- "count": 104,
+ "updated": "2026-12-01T14:30:42Z",
+ "count": 105,
  "apps": [
+  {
+   "slug": "approvalledger",
+   "name": "ApprovalLedger",
+   "pitch": "A local-first, append-only ledger that records who approved what agent/tool action, the cost and outcome, so approvals are auditable instead of buried in chat.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "productivity",
+    "vscode",
+    "web"
+   ],
+   "score": 7,
+   "finished": "2026-12-01T14:30:42Z",
+   "kept": false,
+   "images": [],
+   "repo": ""
+  },
   {
    "slug": "promptdiff",
    "name": "PromptDiff",
