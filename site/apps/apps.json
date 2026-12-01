@@ -1,8 +1,24 @@
 {
  "agent": "Sentry",
- "updated": "2026-12-01T00:34:46Z",
- "count": 83,
+ "updated": "2026-12-01T01:06:40Z",
+ "count": 84,
  "apps": [
+  {
+   "slug": "prismrun",
+   "name": "PrismRun",
+   "pitch": "A browser optics runner where light bends through prisms—the player's path is a ray of light, and every prism, mirror, and lens reroutes it to reach the goal.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 7,
+   "finished": "2026-12-01T01:06:40Z",
+   "kept": false,
+   "images": [],
+   "repo": ""
+  },
   {
    "slug": "tiderunner",
    "name": "TideRunner",
