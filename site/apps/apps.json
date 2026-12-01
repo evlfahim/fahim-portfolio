@@ -1,8 +1,24 @@
 {
  "agent": "Sentry",
- "updated": "2026-12-01T00:12:24Z",
- "count": 82,
+ "updated": "2026-12-01T00:34:42Z",
+ "count": 83,
  "apps": [
+  {
+   "slug": "tiderunner",
+   "name": "TideRunner",
+   "pitch": "Browser endless runner where tide rises and currents push; better than generic runners by adding water pressure and daily seeds.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-01T00:34:42Z",
+   "kept": false,
+   "images": [],
+   "repo": ""
+  },
   {
    "slug": "commitcard",
    "name": "CommitCard",
