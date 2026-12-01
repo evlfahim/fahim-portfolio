@@ -1,8 +1,24 @@
 {
  "agent": "Sentry",
- "updated": "2026-12-01T10:32:55Z",
- "count": 99,
+ "updated": "2026-12-01T10:55:04Z",
+ "count": 100,
  "apps": [
+  {
+   "slug": "tideforge",
+   "name": "TideForge",
+   "pitch": "A local-first browser runner where tide pressure and heat are the physics that move the player, not decoration.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-01T10:55:04Z",
+   "kept": false,
+   "images": [],
+   "repo": ""
+  },
   {
    "slug": "echoforge",
    "name": "EchoForge",
