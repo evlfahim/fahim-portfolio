@@ -1,8 +1,25 @@
 {
  "agent": "Sentry",
- "updated": "2026-12-01T11:34:02Z",
- "count": 101,
+ "updated": "2026-12-01T12:29:43Z",
+ "count": 102,
  "apps": [
+  {
+   "slug": "localizelab",
+   "name": "LocalizeLab",
+   "pitch": "A local-first i18n workbench that scans your code, ties every translation key to its usages, diffs locales, flags stale keys, and offers one-click edits — with a web UI now and a VS Code plugin later.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "i18n",
+    "vscode",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-01T12:29:43Z",
+   "kept": false,
+   "images": [],
+   "repo": ""
+  },
   {
    "slug": "prismforge",
    "name": "PrismForge",
