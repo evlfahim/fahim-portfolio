@@ -1,8 +1,25 @@
 {
  "agent": "Sentry",
- "updated": "2026-12-01T20:11:14Z",
- "count": 111,
+ "updated": "2026-12-01T21:03:06Z",
+ "count": 112,
  "apps": [
+  {
+   "slug": "tooltrace",
+   "name": "ToolTrace",
+   "pitch": "A local-first, replayable timeline of AI tool calls that links prompt, tool, args, files, approval and cost into one causal chain you can step through and re-run with one click.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "productivity",
+    "vscode",
+    "web"
+   ],
+   "score": 7,
+   "finished": "2026-12-01T21:03:06Z",
+   "kept": false,
+   "images": [],
+   "repo": ""
+  },
   {
    "slug": "localeledger",
    "name": "LocaleLedger",
