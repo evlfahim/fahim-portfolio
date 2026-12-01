@@ -1,8 +1,25 @@
 {
  "agent": "Sentry",
- "updated": "2026-12-01T07:06:02Z",
- "count": 94,
+ "updated": "2026-12-01T07:46:07Z",
+ "count": 95,
  "apps": [
+  {
+   "slug": "reviewradar",
+   "name": "ReviewRadar",
+   "pitch": "A local-first review inbox that merges PR comments, CI failures, vault notes and calendar events into one ranked queue where every item shows why it matters and ends in a single next action.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "obsidian",
+    "productivity",
+    "vscode"
+   ],
+   "score": 8,
+   "finished": "2026-12-01T07:46:07Z",
+   "kept": false,
+   "images": [],
+   "repo": ""
+  },
   {
    "slug": "agenttrace",
    "name": "AgentTrace",
