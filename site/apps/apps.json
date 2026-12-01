@@ -1,8 +1,33 @@
 {
  "agent": "Sentry",
- "updated": "2026-12-01T08:59:21Z",
- "count": 96,
+ "updated": "2026-12-01T09:27:29Z",
+ "count": 97,
  "apps": [
+  {
+   "slug": "cloudrunner",
+   "name": "CloudRunner",
+   "pitch": "A browser endless runner where the wind is the core mechanic: layered drifting clouds, gusts, and lift zones push a balloon through a procedurally generated sky.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-01T09:27:29Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/cloudrunner/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/cloudrunner/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": ""
+  },
   {
    "slug": "runbook",
    "name": "Runbook",
