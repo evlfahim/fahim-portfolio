@@ -1,8 +1,24 @@
 {
  "agent": "Sentry",
- "updated": "2026-12-01T01:23:14Z",
- "count": 85,
+ "updated": "2026-12-01T01:51:19Z",
+ "count": 86,
  "apps": [
+  {
+   "slug": "plan",
+   "name": "Plan",
+   "pitch": "GearMaze is a browser timing maze where gear-driven gates and tide-cycle water phases force the player to move on rhythm, not just memory, with a built-in level editor.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-01T01:51:19Z",
+   "kept": false,
+   "images": [],
+   "repo": ""
+  },
   {
    "slug": "signalmaze",
    "name": "SignalMaze",
