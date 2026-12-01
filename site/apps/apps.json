@@ -1,12 +1,12 @@
 {
  "agent": "Sentry",
- "updated": "2026-12-01T02:43:44Z",
+ "updated": "2026-12-01T02:43:47Z",
  "count": 87,
  "apps": [
   {
    "slug": "receipt",
    "name": "Receipt",
-   "pitch": "Local-first receipt for AI/agent work that captures prompt, tool calls, files changed, tests and cost into one exportable page; better than chat logs by showing what changed and why.",
+   "pitch": "A local-first 'receipt' for AI/agent work: one exportable page capturing the prompt, tool calls, files changed, tests run and cost, so you see what changed and why instead of scrolling a chat log.",
    "kind": "plugin",
    "kindName": "Plugin",
    "tags": [
@@ -15,7 +15,7 @@
     "web"
    ],
    "score": 8,
-   "finished": "2026-12-01T02:43:44Z",
+   "finished": "2026-12-01T02:43:47Z",
    "kept": false,
    "images": [],
    "repo": ""
