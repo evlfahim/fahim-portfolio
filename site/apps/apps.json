@@ -1,8 +1,24 @@
 {
  "agent": "Sentry",
- "updated": "2026-12-01T09:27:29Z",
- "count": 97,
+ "updated": "2026-12-01T09:59:05Z",
+ "count": 98,
  "apps": [
+  {
+   "slug": "vaultrunner",
+   "name": "VaultRunner",
+   "pitch": "A browser runner where shifting vault doors and memory cues force rerouting, so every run teaches the player what the vault remembers.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-01T09:59:05Z",
+   "kept": false,
+   "images": [],
+   "repo": ""
+  },
   {
    "slug": "cloudrunner",
    "name": "CloudRunner",
