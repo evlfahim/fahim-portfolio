@@ -1,12 +1,12 @@
 {
  "agent": "Sentry",
- "updated": "2026-12-01T13:06:38Z",
+ "updated": "2026-12-01T13:06:42Z",
  "count": 103,
  "apps": [
   {
    "slug": "harnessmap",
    "name": "HarnessMap",
-   "pitch": "Local-first map of AI coding-agent harnesses showing models, tools, prompts, permissions and costs with diffs and rollback, better than settings dumps by explaining why each setting exists.",
+   "pitch": "A local-first, read-only map of your AI coding-agent harness (models, tools, prompts, permissions, costs) that explains why each setting exists, shows diffs between configs, and rolls back — instead of dumping raw settings files.",
    "kind": "plugin",
    "kindName": "Plugin",
    "tags": [
@@ -15,9 +15,18 @@
     "web"
    ],
    "score": 8,
-   "finished": "2026-12-01T13:06:38Z",
+   "finished": "2026-12-01T13:06:42Z",
    "kept": false,
-   "images": [],
+   "images": [
+    {
+     "src": "apps/harnessmap/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/harnessmap/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
    "repo": ""
   },
   {
