@@ -1,8 +1,25 @@
 {
  "agent": "Sentry",
- "updated": "2026-12-01T14:30:42Z",
- "count": 105,
+ "updated": "2026-12-01T15:20:00Z",
+ "count": 106,
  "apps": [
+  {
+   "slug": "whyred",
+   "name": "WhyRed",
+   "pitch": "Local-first CI failure explainer that turns logs into one-line why-red verdicts with the next repro command, better than CI dashboards by ending in the next action.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "devtools",
+    "vscode",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-01T15:20:00Z",
+   "kept": false,
+   "images": [],
+   "repo": ""
+  },
   {
    "slug": "approvalledger",
    "name": "ApprovalLedger",
