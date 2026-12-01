@@ -1,8 +1,24 @@
 {
  "agent": "Sentry",
- "updated": "2026-12-01T15:20:04Z",
- "count": 106,
+ "updated": "2026-12-01T16:54:52Z",
+ "count": 107,
  "apps": [
+  {
+   "slug": "decompmaze",
+   "name": "DecompMaze",
+   "pitch": "A browser maze where every tile, collision, and turn rule comes from a decompiled game map, so source-port accuracy is the playable mechanic rather than a cosmetic theme.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-01T16:54:52Z",
+   "kept": false,
+   "images": [],
+   "repo": ""
+  },
   {
    "slug": "whyred",
    "name": "WhyRed",
