@@ -1,8 +1,25 @@
 {
  "agent": "Sentry",
- "updated": "2026-12-01T01:51:19Z",
- "count": 86,
+ "updated": "2026-12-01T02:43:44Z",
+ "count": 87,
  "apps": [
+  {
+   "slug": "receipt",
+   "name": "Receipt",
+   "pitch": "Local-first receipt for AI/agent work that captures prompt, tool calls, files changed, tests and cost into one exportable page; better than chat logs by showing what changed and why.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "productivity",
+    "vscode",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-01T02:43:44Z",
+   "kept": false,
+   "images": [],
+   "repo": ""
+  },
   {
    "slug": "plan",
    "name": "Plan",
