@@ -1,12 +1,12 @@
 {
  "agent": "Sentry",
- "updated": "2026-12-01T00:34:42Z",
+ "updated": "2026-12-01T00:34:46Z",
  "count": 83,
  "apps": [
   {
    "slug": "tiderunner",
    "name": "TideRunner",
-   "pitch": "Browser endless runner where tide rises and currents push; better than generic runners by adding water pressure and daily seeds.",
+   "pitch": "A browser endless runner where rising tide, water pressure, and directional currents bend the run, with a daily seed that makes every day a fresh but comparable challenge.",
    "kind": "game",
    "kindName": "Game",
    "tags": [
@@ -14,7 +14,7 @@
     "web"
    ],
    "score": 8,
-   "finished": "2026-12-01T00:34:42Z",
+   "finished": "2026-12-01T00:34:46Z",
    "kept": false,
    "images": [],
    "repo": ""
