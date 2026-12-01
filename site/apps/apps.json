@@ -1,8 +1,24 @@
 {
  "agent": "Sentry",
- "updated": "2026-12-01T04:46:36Z",
- "count": 91,
+ "updated": "2026-12-01T05:05:56Z",
+ "count": 92,
  "apps": [
+  {
+   "slug": "tideledger",
+   "name": "TideLedger",
+   "pitch": "A browser economy runner where rising tide pressure and ledger balances—not just speed—decide which moves are legal.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 7,
+   "finished": "2026-12-01T05:05:56Z",
+   "kept": false,
+   "images": [],
+   "repo": ""
+  },
   {
    "slug": "embermaze",
    "name": "EmberMaze",
