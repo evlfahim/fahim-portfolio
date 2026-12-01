@@ -1,8 +1,25 @@
 {
  "agent": "Sentry",
- "updated": "2026-12-01T05:47:47Z",
- "count": 93,
+ "updated": "2026-12-01T07:06:02Z",
+ "count": 94,
  "apps": [
+  {
+   "slug": "agenttrace",
+   "name": "AgentTrace",
+   "pitch": "A local-first, replayable timeline that links every prompt, tool call, file change, test result and cost into one causal chain for AI coding agents — with a VS Code plugin as the first UI.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "productivity",
+    "vscode",
+    "web"
+   ],
+   "score": 7,
+   "finished": "2026-12-01T07:06:02Z",
+   "kept": false,
+   "images": [],
+   "repo": ""
+  },
   {
    "slug": "signalgarden",
    "name": "SignalGarden",
