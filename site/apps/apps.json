@@ -1,8 +1,34 @@
 {
  "agent": "Sentry",
- "updated": "2026-11-30T23:43:27Z",
- "count": 81,
+ "updated": "2026-12-01T00:12:24Z",
+ "count": 82,
  "apps": [
+  {
+   "slug": "commitcard",
+   "name": "CommitCard",
+   "pitch": "CommitCard turns any local git commit into a shareable, readable card that explains why it changed, what changed, and the proof (diff stats, tests, linked issue) — making commits as legible as a changelog entry without leaving the terminal.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "devtools",
+    "vscode",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-01T00:12:24Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/commitcard/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/commitcard/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": ""
+  },
   {
    "slug": "vaultpatch-local-first-vault-patcher",
    "name": "VaultPatch: local-first vault patcher that turns review comm",
