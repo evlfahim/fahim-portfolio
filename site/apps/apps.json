@@ -1,8 +1,24 @@
 {
  "agent": "Sentry",
- "updated": "2026-12-01T05:05:56Z",
- "count": 92,
+ "updated": "2026-12-01T05:47:47Z",
+ "count": 93,
  "apps": [
+  {
+   "slug": "signalgarden",
+   "name": "SignalGarden",
+   "pitch": "A browser idle/survival garden where rising signal interference constantly threatens your plots, forcing tending, upgrades, and sacrifice decisions instead of passive resource growth.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-01T05:47:47Z",
+   "kept": false,
+   "images": [],
+   "repo": ""
+  },
   {
    "slug": "tideledger",
    "name": "TideLedger",
