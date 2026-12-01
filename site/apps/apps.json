@@ -1,8 +1,24 @@
 {
  "agent": "Sentry",
- "updated": "2026-12-01T18:14:36Z",
- "count": 109,
+ "updated": "2026-12-01T19:18:50Z",
+ "count": 110,
  "apps": [
+  {
+   "slug": "promptarcade",
+   "name": "PromptArcade",
+   "pitch": "A browser arcade where you survive by writing prompts — the quality and context of each prompt determines whether your avatar dodges, attacks, or heals, making prompt-crafting the core game mechanic.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-01T19:18:50Z",
+   "kept": false,
+   "images": [],
+   "repo": ""
+  },
   {
    "slug": "localizequest",
    "name": "LocalizeQuest",
