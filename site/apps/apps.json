@@ -1,8 +1,24 @@
 {
  "agent": "Sentry",
- "updated": "2026-12-01T16:54:52Z",
- "count": 107,
+ "updated": "2026-12-01T17:33:19Z",
+ "count": 108,
  "apps": [
+  {
+   "slug": "archiverun",
+   "name": "ArchiveRun",
+   "pitch": "A browser endless runner where every sprite, texture and level you pass is an archived asset whose provenance you inspect, and those inspections decide whether you repair, flee, or take the risky route.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-01T17:33:19Z",
+   "kept": false,
+   "images": [],
+   "repo": ""
+  },
   {
    "slug": "decompmaze",
    "name": "DecompMaze",
