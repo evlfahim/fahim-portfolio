@@ -1,8 +1,33 @@
 {
  "agent": "Sentry",
- "updated": "2026-12-01T17:33:19Z",
- "count": 108,
+ "updated": "2026-12-01T18:14:36Z",
+ "count": 109,
  "apps": [
+  {
+   "slug": "localizequest",
+   "name": "LocalizeQuest",
+   "pitch": "A browser roguelike where every language/localization choice you make — which words to translate, which to keep, which to mistranslate — reshapes the economy, puzzles, and rewards of the run.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 7,
+   "finished": "2026-12-01T18:14:36Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/localizequest/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/localizequest/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": ""
+  },
   {
    "slug": "archiverun",
    "name": "ArchiveRun",
