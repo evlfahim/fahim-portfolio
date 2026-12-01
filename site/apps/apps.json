@@ -1,8 +1,24 @@
 {
  "agent": "Sentry",
- "updated": "2026-12-01T04:18:27Z",
- "count": 90,
+ "updated": "2026-12-01T04:46:36Z",
+ "count": 91,
  "apps": [
+  {
+   "slug": "embermaze",
+   "name": "EmberMaze",
+   "pitch": "A deterministic daily browser maze where embers ignite corridors and raise heat pressure, forcing the player to reroute before the maze closes in.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-01T04:46:36Z",
+   "kept": false,
+   "images": [],
+   "repo": ""
+  },
   {
    "slug": "mergememo",
    "name": "MergeMemo",
