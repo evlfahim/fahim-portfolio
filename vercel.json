@@ -1,0 +1,26 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "",
+  "installCommand": "",
+  "outputDirectory": "site",
+  "redirects": [
+    { "source": "/about", "destination": "/#profile", "permanent": true },
+    { "source": "/contact", "destination": "/#comms", "permanent": true },
+    { "source": "/projects", "destination": "/#arcade", "permanent": true },
+    { "source": "/projects/:path*", "destination": "/#arcade", "permanent": true }
+  ],
+  "headers": [
+    {
+      "source": "/apps/apps.json",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }
+      ]
+    }
+  ]
+}
