@@ -1,8 +1,1106 @@
 {
  "agent": "Sentry",
- "updated": "2026-12-01T21:40:50Z",
- "count": 113,
+ "updated": "2026-12-03T20:19:10Z",
+ "count": 160,
  "apps": [
+  {
+   "slug": "echotiles",
+   "name": "EchoTiles",
+   "pitch": "A browser tile-matching game where every move sends an echo that reveals the hidden path, turning sound into the core navigation mechanic instead of decoration.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-03T20:19:10Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/echotiles/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/echotiles/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": "https://github.com/evlfahim/echotiles"
+  },
+  {
+   "slug": "portmaze",
+   "name": "PortMaze",
+   "pitch": "A browser maze where every tile is a source port: you win by routing a signal through accurately-aligned ports, and only tiles whose ports match your incoming direction are walkable.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-03T19:44:28Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/portmaze/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/portmaze/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": "https://github.com/evlfahim/portmaze"
+  },
+  {
+   "slug": "meetingledger",
+   "name": "MeetingLedger",
+   "pitch": "MeetingLedger is a local-first ledger that turns meeting transcripts into linked decisions and action items with full provenance (timestamp, speaker, source quote), exportable to Markdown/Obsidian and trackable as tasks.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "obsidian",
+    "productivity",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-03T08:57:58Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/meetingledger/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/meetingledger/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": "https://github.com/evlfahim/meetingledger"
+  },
+  {
+   "slug": "linkledger",
+   "name": "LinkLedger",
+   "pitch": "A local-first link ledger that scans notes, tasks, and code, finds broken or unlinked references, and ends in one-click fixes instead of a static graph.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "obsidian",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-03T08:26:17Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/linkledger/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/linkledger/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": "https://github.com/evlfahim/linkledger"
+  },
+  {
+   "slug": "commandledger",
+   "name": "CommandLedger",
+   "pitch": "A local-first command ledger that captures terminal history with exit codes, captured output and one-click rerun — explaining why a command failed and ending in action, not just a list of old lines.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "devtools",
+    "vscode",
+    "web"
+   ],
+   "score": 7,
+   "finished": "2026-12-03T07:58:50Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/commandledger/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/commandledger/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": "https://github.com/evlfahim/commandledger"
+  },
+  {
+   "slug": "promptmaze",
+   "name": "PromptMaze",
+   "pitch": "A browser maze where every turn is a prompt-engineering survival check: the player reads room context, inventory and history, then writes a prompt whose quality decides whether the sentry dodges, attacks, heals, or gets caught.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-03T07:23:49Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/promptmaze/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/promptmaze/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": "https://github.com/evlfahim/promptmaze"
+  },
+  {
+   "slug": "assetquest",
+   "name": "AssetQuest",
+   "pitch": "AssetQuest is a browser roguelike where every sprite, texture and level you encounter carries inspectable provenance (author, license, source, version, tags), and your inspections drive upgrades, synergies and end-of-run decisions.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-03T06:59:58Z",
+   "kept": false,
+   "images": [],
+   "repo": "https://github.com/evlfahim/assetquest"
+  },
+  {
+   "slug": "prismrunner",
+   "name": "PrismRunner",
+   "pitch": "A browser runner where your light beam bends through water-filled prisms to reach targets, turning refraction and water flow into the core game mechanic instead of a generic obstacle runner.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-03T06:32:55Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/prismrunner/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/prismrunner/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": "https://github.com/evlfahim/prismrunner"
+  },
+  {
+   "slug": "echorunner",
+   "name": "EchoRunner",
+   "pitch": "A local-first browser runner where the player's own echoes (sound pulses) reveal hidden doors and reroute the path, turning sound into the core game mechanic instead of a cosmetic extra.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-03T05:43:45Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/echorunner/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/echorunner/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": "https://github.com/evlfahim/echorunner"
+  },
+  {
+   "slug": "localequeue",
+   "name": "LocaleQueue",
+   "pitch": "A local-first i18n queue that maps stale keys, locale diffs and code references into one-click copy/edit actions, so every translation is tied to its implementation.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "i18n",
+    "vscode",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-03T05:25:44Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/localequeue/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/localequeue/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": "https://github.com/evlfahim/localequeue"
+  },
+  {
+   "slug": "agentledger",
+   "name": "AgentLedger",
+   "pitch": "A local-first, hash-chained ledger that records every agent run — prompt, tools, files, tests, cost and outcome — so agent work is auditable, comparable and replayable instead of buried in chat logs.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "productivity",
+    "vscode",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-03T04:50:29Z",
+   "kept": false,
+   "images": [],
+   "repo": "https://github.com/evlfahim/agentledger"
+  },
+  {
+   "slug": "reviewqueue",
+   "name": "ReviewQueue",
+   "pitch": "A local-first, single-screen review queue that merges PR comments, CI failures, vault notes and calendar events into one ranked next-action list that ends in a single review action.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "obsidian",
+    "productivity",
+    "vscode",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-03T04:14:40Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/reviewqueue/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/reviewqueue/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": "https://github.com/evlfahim/reviewqueue"
+  },
+  {
+   "slug": "releasequeue",
+   "name": "ReleaseQueue",
+   "pitch": "A local-first CLI and web app that turns commits, PRs, test results and screenshots into a one-page ship note with risks and rollback, ending in the next ship action.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "devtools",
+    "vscode",
+    "web"
+   ],
+   "score": 7,
+   "finished": "2026-12-03T03:46:48Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/releasequeue/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/releasequeue/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": "https://github.com/evlfahim/releasequeue"
+  },
+  {
+   "slug": "proofrunner",
+   "name": "ProofRunner",
+   "pitch": "A browser-based test runner where each passing proof artifact (assertion, screenshot, trace) unlocks the next path in a gauntlet, making proof itself the mechanic rather than a passive report.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 7,
+   "finished": "2026-12-03T02:40:29Z",
+   "kept": false,
+   "images": [],
+   "repo": "https://github.com/evlfahim/proofrunner"
+  },
+  {
+   "slug": "vaultquest",
+   "name": "VaultQuest",
+   "pitch": "A browser roguelike where every memory cue you collect reveals hidden doors and reroutes your path, turning memory into the core mechanic rather than a decoration.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-03T01:58:33Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/vaultquest/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/vaultquest/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": "https://github.com/evlfahim/vaultquest"
+  },
+  {
+   "slug": "promptrunner",
+   "name": "PromptRunner",
+   "pitch": "A browser endless runner where your typed prompt — not your reflexes — decides survival: a context-limited planner only sees a small window of the track, so precise, well-timed prompts ('3 right, jump high') beat vague ones, and every run is scored on prompt quality.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 7,
+   "finished": "2026-12-03T01:00:06Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/promptrunner/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/promptrunner/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": "https://github.com/evlfahim/promptrunner"
+  },
+  {
+   "slug": "assetrunner",
+   "name": "AssetRunner",
+   "pitch": "A local browser runner that plays a game/level while every sprite, texture, and level asset is inspected live, with asset provenance recorded as the decision mechanic.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-03T00:23:34Z",
+   "kept": false,
+   "images": [],
+   "repo": "https://github.com/evlfahim/assetrunner"
+  },
+  {
+   "slug": "tilequest",
+   "name": "TileQuest",
+   "pitch": "A browser roguelike where the chosen CP437 tileset and source-port ruleset are not cosmetic: glyph coverage, wall bitmasking, and port-accurate movement rules change how the player moves, sees, and wins.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-02T23:47:00Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/tilequest/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/tilequest/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": "https://github.com/evlfahim/tilequest"
+  },
+  {
+   "slug": "localeproof",
+   "name": "LocaleProof",
+   "pitch": "A local-first i18n proof tool that ties every translation key to its code usage, diffs locales, flags stale/unused keys, and proposes edits — with a VS Code plugin as the thin UI layer over a standalone CLI.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "i18n",
+    "vscode",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-02T23:22:24Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/localeproof/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/localeproof/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": "https://github.com/evlfahim/localeproof"
+  },
+  {
+   "slug": "agentproof",
+   "name": "AgentProof",
+   "pitch": "A local-first CLI and one-page web proof that turns any coding-agent run into an auditable, integrity-checked evidence page — prompt, tools, files, tests, cost and rollback — instead of a chat log you can't verify.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "productivity",
+    "vscode",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-02T22:09:46Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/agentproof/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/agentproof/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": "https://github.com/evlfahim/agentproof"
+  },
+  {
+   "slug": "vaultproof",
+   "name": "VaultProof",
+   "pitch": "A local-first vault tidy-up tool that turns graph noise, stale links and unreviewed notes into a one-click queue where every item carries proof and a safe action.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "obsidian",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-02T21:26:51Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/vaultproof/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/vaultproof/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": "https://github.com/evlfahim/vaultproof"
+  },
+  {
+   "slug": "harnessshelf",
+   "name": "HarnessShelf",
+   "pitch": "A local-first shelf that records why each model, tool, and prompt is enabled, links every entry to the sessions that used it, and turns a settings dump into a searchable, reasoned knowledge base.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "devtools",
+    "vscode",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-02T20:42:35Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/harnessshelf/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/harnessshelf/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": "https://github.com/evlfahim/harnessshelf"
+  },
+  {
+   "slug": "screenshotledger",
+   "name": "ScreenshotLedger",
+   "pitch": "A local-first ledger that hangs screenshots and clipboard items on a line, proves where each came from, and links them to notes/tasks with one-click export.",
+   "kind": "web",
+   "kindName": "Web app",
+   "tags": [
+    "browser",
+    "productivity",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-02T19:56:00Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/screenshotledger/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/screenshotledger/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": "https://github.com/evlfahim/screenshotledger"
+  },
+  {
+   "slug": "decompledger",
+   "name": "DecompLedger",
+   "pitch": "A local-first checklist ledger that turns decomp/source-port awesome lists into verified, actionable next steps for games, ports, and tilesets.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-02T19:18:47Z",
+   "kept": false,
+   "images": [],
+   "repo": "https://github.com/evlfahim/decompledger"
+  },
+  {
+   "slug": "promptreplay",
+   "name": "PromptReplay",
+   "pitch": "PromptReplay is a local-first prompt replay tool that records every prompt version and run in a local SQLite store, then shows token/cost/output deltas between versions and one-click replays against test cases — so you see what changed and why, not just a log of what happened.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "productivity",
+    "vscode",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-02T18:41:38Z",
+   "kept": false,
+   "images": [],
+   "repo": "https://github.com/evlfahim/promptreplay"
+  },
+  {
+   "slug": "assetledger",
+   "name": "AssetLedger",
+   "pitch": "A local-first, plain-file asset provenance ledger for games that ties every asset to a recorded decision (source, license, fidelity, why it was accepted) with one-click verify.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-02T18:06:17Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/assetledger/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/assetledger/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": "https://github.com/evlfahim/assetledger"
+  },
+  {
+   "slug": "soundmaze",
+   "name": "SoundMaze",
+   "pitch": "A browser maze where each step emits an echo that reveals hidden corridors, so listening becomes the navigation mechanic instead of just following walls.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 7,
+   "finished": "2026-12-02T17:13:28Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/soundmaze/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/soundmaze/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": "https://github.com/evlfahim/soundmaze"
+  },
+  {
+   "slug": "releaseproof",
+   "name": "ReleaseProof",
+   "pitch": "A local-first CLI/web tool that turns commits, PRs, test results and screenshots into a one-page ship note that explains why a release is safe to ship, what could break, and how to roll back.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "devtools",
+    "vscode",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-02T16:38:26Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/releaseproof/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/releaseproof/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": "https://github.com/evlfahim/releaseproof"
+  },
+  {
+   "slug": "vaulttidy",
+   "name": "VaultTidy",
+   "pitch": "A local-first vault tidy that scans your notes, flags stale, unlinked or unreviewed files, and ends in one-click archive/rewrite/link fixes instead of leaving you staring at a graph.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "obsidian",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-02T15:49:03Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/vaulttidy/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/vaulttidy/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": "https://github.com/evlfahim/vaulttidy"
+  },
+  {
+   "slug": "stringtrail",
+   "name": "StringTrail",
+   "pitch": "A local-first i18n trail that maps every string key to its code usages, locale diffs and stale usage, with one-click copy/edit — so you always know where a key lives, what's missing, and what's dead.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "i18n",
+    "vscode",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-02T15:04:21Z",
+   "kept": false,
+   "images": [],
+   "repo": "https://github.com/evlfahim/stringtrail"
+  },
+  {
+   "slug": "harnesswhy",
+   "name": "HarnessWhy",
+   "pitch": "A local-first why-sheet that reads a harness's model, tools, prompts, permissions and cost settings and explains why each exists, flags stale ones, and proposes a rollback.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "devtools",
+    "vscode",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-02T14:07:53Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/harnesswhy/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/harnesswhy/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": "https://github.com/evlfahim/harnesswhy"
+  },
+  {
+   "slug": "agentscorecard",
+   "name": "AgentScorecard",
+   "pitch": "A local-first CLI + web dashboard that reruns the same task across harnesses/models and produces a pass/fail scorecard with cost, time and a one-line reason, making agent work comparable instead of buried in chat logs.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "productivity",
+    "vscode",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-02T12:50:29Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/agentscorecard/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/agentscorecard/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": "https://github.com/evlfahim/agentscorecard"
+  },
+  {
+   "slug": "proofmaze",
+   "name": "ProofMaze",
+   "pitch": "A browser maze where every locked path is opened by a verifiable proof artifact (hash preimage, signature, or ZK-style proof) rather than a key, so solving the maze means producing and checking proofs.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-02T11:07:20Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/proofmaze/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/proofmaze/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": "https://github.com/evlfahim/proofmaze"
+  },
+  {
+   "slug": "contextrunner",
+   "name": "ContextRunner",
+   "pitch": "ContextRunner is a browser-based test/demo runner where the page under test is a small maze of 'doors', and each door only opens when the runner supplies the right context cue (URL params, localStorage flags, headers, or a declared context file), turning context into the mechanic instead of a hidden setup step.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 7,
+   "finished": "2026-12-02T09:10:16Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/contextrunner/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/contextrunner/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": "https://github.com/evlfahim/contextrunner"
+  },
+  {
+   "slug": "flagrunner",
+   "name": "FlagRunner",
+   "pitch": "A browser runner where every feature flag is a live mechanic that reshapes the track, obstacles, and score instead of sitting as decoration.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-02T08:41:40Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/flagrunner/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/flagrunner/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": "https://github.com/evlfahim/flagrunner"
+  },
+  {
+   "slug": "echomaze",
+   "name": "EchoMaze",
+   "pitch": "A browser maze where every ping sends a sound wave that reflects off walls and reveals hidden corridors, turning sound into the core navigation mechanic.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-02T08:02:07Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/echomaze/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/echomaze/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": "https://github.com/evlfahim/echomaze"
+  },
+  {
+   "slug": "cibrief",
+   "name": "CIBrief",
+   "pitch": "CIBrief turns a failing check into a one-page local brief with repro, owner and next command, so the fix starts before the dashboard gets reopened.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "devtools",
+    "vscode",
+    "web"
+   ],
+   "score": 7,
+   "finished": "2026-12-02T06:21:11Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/cibrief/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/cibrief/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": "https://github.com/evlfahim/cibrief"
+  },
+  {
+   "slug": "flagboard",
+   "name": "FlagBoard",
+   "pitch": "A local-first, zero-dependency feature-flag board that lists every flag with its owner, expiry and staleness, and turns flag debt into a cleanup queue.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "devtools",
+    "vscode",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-02T05:06:30Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/flagboard/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/flagboard/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": "https://github.com/evlfahim/flagboard"
+  },
+  {
+   "slug": "shipsheet",
+   "name": "ShipSheet",
+   "pitch": "ShipSheet turns local commits, PRs and issues into a one-page ship note that explains why to ship, what could break, and how to roll back.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "devtools",
+    "vscode",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-02T04:13:41Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/shipsheet/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/shipsheet/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": "https://github.com/evlfahim/shipsheet"
+  },
+  {
+   "slug": "decisiondeck",
+   "name": "DecisionDeck",
+   "pitch": "A local-first decision log that keeps every choice tied to evidence and surfaces stale decisions before they rot.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "obsidian",
+    "productivity",
+    "web"
+   ],
+   "score": 7,
+   "finished": "2026-12-02T03:31:32Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/decisiondeck/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/decisiondeck/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": "https://github.com/evlfahim/decisiondeck"
+  },
+  {
+   "slug": "contextcart",
+   "name": "ContextCart",
+   "pitch": "A local-first context cart that captures files, errors, prompts and decisions from an AI session into a reusable, exportable bundle instead of a tangled chat log.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "productivity",
+    "vscode",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-02T02:39:03Z",
+   "kept": false,
+   "images": [],
+   "repo": "https://github.com/evlfahim/contextcart"
+  },
+  {
+   "slug": "decomprunner",
+   "name": "DecompRunner",
+   "pitch": "A browser runner where every tileset and source-port quirk changes the physics, so chasing fidelity to the original game is the core gameplay loop.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-02T02:04:48Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/decomprunner/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/decomprunner/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": "https://github.com/evlfahim/decomprunner"
+  },
+  {
+   "slug": "memoryrunner",
+   "name": "MemoryRunner",
+   "pitch": "A browser-based runner where every memory cue you collect reveals a hidden door and reroutes the path, turning memory into the core mechanic rather than a cosmetic layer.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-02T01:38:40Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/memoryrunner/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/memoryrunner/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": "https://github.com/evlfahim/memoryrunner"
+  },
+  {
+   "slug": "emberrunner",
+   "name": "EmberRunner",
+   "pitch": "EmberRunner is a browser-based runner where embers ignite trails, heat pressure forces rerouting, and a daily seed keeps every run fresh.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-02T00:56:42Z",
+   "kept": false,
+   "images": [],
+   "repo": "https://github.com/evlfahim/emberrunner"
+  },
+  {
+   "slug": "tidelens",
+   "name": "TideLens",
+   "pitch": "A browser runner where a beam of light travels through water-filled prisms and currents, bending, splitting, and refracting as it flows toward the goal.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-02T00:00:50Z",
+   "kept": false,
+   "images": [],
+   "repo": "https://github.com/evlfahim/tidelens"
+  },
+  {
+   "slug": "dictationledger",
+   "name": "DictationLedger",
+   "pitch": "A local-first dictation-to-task app that turns spoken notes into linked todos with full provenance — every task traces back to the exact audio/transcript moment it came from — and exports in one click.",
+   "kind": "web",
+   "kindName": "Web app",
+   "tags": [
+    "productivity",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-01T23:27:27Z",
+   "kept": false,
+   "images": [],
+   "repo": "https://github.com/evlfahim/dictationledger"
+  },
+  {
+   "slug": "serviceledger",
+   "name": "ServiceLedger",
+   "pitch": "A local-first ledger of dev services that records owner, health, and why-held reasons, and tells you the single next action instead of just listing ports.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "devtools",
+    "vscode",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-01T22:44:50Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/serviceledger/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/serviceledger/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": "https://github.com/evlfahim/serviceledger"
+  },
   {
    "slug": "vaultpulse",
    "name": "VaultPulse",
@@ -17,7 +1115,7 @@
    "finished": "2026-12-01T21:40:50Z",
    "kept": false,
    "images": [],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/vaultpulse"
   },
   {
    "slug": "tooltrace",
@@ -34,7 +1132,7 @@
    "finished": "2026-12-01T21:03:06Z",
    "kept": false,
    "images": [],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/tooltrace"
   },
   {
    "slug": "localeledger",
@@ -60,7 +1158,7 @@
      "view": "mobile"
     }
    ],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/localeledger"
   },
   {
    "slug": "promptarcade",
@@ -76,7 +1174,7 @@
    "finished": "2026-12-01T19:18:50Z",
    "kept": false,
    "images": [],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/promptarcade"
   },
   {
    "slug": "localizequest",
@@ -101,7 +1199,7 @@
      "view": "mobile"
     }
    ],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/localizequest"
   },
   {
    "slug": "archiverun",
@@ -117,7 +1215,7 @@
    "finished": "2026-12-01T17:33:19Z",
    "kept": false,
    "images": [],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/archiverun"
   },
   {
    "slug": "decompmaze",
@@ -133,7 +1231,7 @@
    "finished": "2026-12-01T16:54:52Z",
    "kept": false,
    "images": [],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/decompmaze"
   },
   {
    "slug": "whyred",
@@ -150,7 +1248,7 @@
    "finished": "2026-12-01T15:20:04Z",
    "kept": false,
    "images": [],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/whyred"
   },
   {
    "slug": "approvalledger",
@@ -167,7 +1265,7 @@
    "finished": "2026-12-01T14:30:42Z",
    "kept": false,
    "images": [],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/approvalledger"
   },
   {
    "slug": "promptdiff",
@@ -193,7 +1291,7 @@
      "view": "mobile"
     }
    ],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/promptdiff"
   },
   {
    "slug": "harnessmap",
@@ -219,7 +1317,7 @@
      "view": "mobile"
     }
    ],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/harnessmap"
   },
   {
    "slug": "localizelab",
@@ -236,7 +1334,7 @@
    "finished": "2026-12-01T12:29:43Z",
    "kept": false,
    "images": [],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/localizelab"
   },
   {
    "slug": "prismforge",
@@ -252,7 +1350,7 @@
    "finished": "2026-12-01T11:34:02Z",
    "kept": false,
    "images": [],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/prismforge"
   },
   {
    "slug": "tideforge",
@@ -268,7 +1366,7 @@
    "finished": "2026-12-01T10:55:04Z",
    "kept": false,
    "images": [],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/tideforge"
   },
   {
    "slug": "echoforge",
@@ -284,7 +1382,7 @@
    "finished": "2026-12-01T10:32:55Z",
    "kept": false,
    "images": [],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/echoforge"
   },
   {
    "slug": "vaultrunner",
@@ -300,7 +1398,7 @@
    "finished": "2026-12-01T09:59:05Z",
    "kept": false,
    "images": [],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/vaultrunner"
   },
   {
    "slug": "cloudrunner",
@@ -325,7 +1423,7 @@
      "view": "mobile"
     }
    ],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/cloudrunner"
   },
   {
    "slug": "runbook",
@@ -351,7 +1449,7 @@
      "view": "mobile"
     }
    ],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/runbook"
   },
   {
    "slug": "reviewradar",
@@ -368,7 +1466,7 @@
    "finished": "2026-12-01T07:46:07Z",
    "kept": false,
    "images": [],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/reviewradar"
   },
   {
    "slug": "agenttrace",
@@ -385,7 +1483,7 @@
    "finished": "2026-12-01T07:06:02Z",
    "kept": false,
    "images": [],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/agenttrace"
   },
   {
    "slug": "signalgarden",
@@ -401,7 +1499,7 @@
    "finished": "2026-12-01T05:47:47Z",
    "kept": false,
    "images": [],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/signalgarden"
   },
   {
    "slug": "tideledger",
@@ -417,7 +1515,7 @@
    "finished": "2026-12-01T05:05:56Z",
    "kept": false,
    "images": [],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/tideledger"
   },
   {
    "slug": "embermaze",
@@ -433,7 +1531,7 @@
    "finished": "2026-12-01T04:46:36Z",
    "kept": false,
    "images": [],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/embermaze"
   },
   {
    "slug": "mergememo",
@@ -459,7 +1557,7 @@
      "view": "mobile"
     }
    ],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/mergememo"
   },
   {
    "slug": "backloglens",
@@ -476,7 +1574,7 @@
    "finished": "2026-12-01T03:47:05Z",
    "kept": false,
    "images": [],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/backloglens"
   },
   {
    "slug": "scriptshelf",
@@ -502,7 +1600,7 @@
      "view": "mobile"
     }
    ],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/scriptshelf"
   },
   {
    "slug": "receipt",
@@ -519,7 +1617,7 @@
    "finished": "2026-12-01T02:43:47Z",
    "kept": false,
    "images": [],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/receipt"
   },
   {
    "slug": "plan",
@@ -535,7 +1633,7 @@
    "finished": "2026-12-01T01:51:19Z",
    "kept": false,
    "images": [],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/plan"
   },
   {
    "slug": "signalmaze",
@@ -560,7 +1658,7 @@
      "view": "mobile"
     }
    ],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/signalmaze"
   },
   {
    "slug": "prismrun",
@@ -576,7 +1674,7 @@
    "finished": "2026-12-01T01:06:40Z",
    "kept": false,
    "images": [],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/prismrun"
   },
   {
    "slug": "tiderunner",
@@ -592,7 +1690,7 @@
    "finished": "2026-12-01T00:34:46Z",
    "kept": false,
    "images": [],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/tiderunner"
   },
   {
    "slug": "commitcard",
@@ -618,7 +1716,7 @@
      "view": "mobile"
     }
    ],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/commitcard"
   },
   {
    "slug": "vaultpatch-local-first-vault-patcher",
@@ -643,7 +1741,7 @@
      "view": "mobile"
     }
    ],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/vaultpatch-local-first-vault-patcher"
   },
   {
    "slug": "docpilot",
@@ -669,7 +1767,7 @@
      "view": "mobile"
     }
    ],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/docpilot"
   },
   {
    "slug": "agentqueue",
@@ -686,7 +1784,7 @@
    "finished": "2026-11-30T22:31:37Z",
    "kept": false,
    "images": [],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/agentqueue"
   },
   {
    "slug": "configtrail",
@@ -703,7 +1801,7 @@
    "finished": "2026-11-30T21:04:04Z",
    "kept": false,
    "images": [],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/configtrail"
   },
   {
    "slug": "forklens",
@@ -729,7 +1827,7 @@
      "view": "mobile"
     }
    ],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/forklens"
   },
   {
    "slug": "signaltide",
@@ -745,7 +1843,7 @@
    "finished": "2026-11-30T19:22:08Z",
    "kept": false,
    "images": [],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/signaltide"
   },
   {
    "slug": "coindrift",
@@ -770,7 +1868,7 @@
      "view": "mobile"
     }
    ],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/coindrift"
   },
   {
    "slug": "tideweave",
@@ -795,7 +1893,7 @@
      "view": "mobile"
     }
    ],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/tideweave"
   },
   {
    "slug": "portmap",
@@ -821,7 +1919,7 @@
      "view": "mobile"
     }
    ],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/portmap"
   },
   {
    "slug": "vaultmap",
@@ -846,7 +1944,7 @@
      "view": "mobile"
     }
    ],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/vaultmap"
   },
   {
    "slug": "queuecraft",
@@ -872,7 +1970,7 @@
      "view": "mobile"
     }
    ],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/queuecraft"
   },
   {
    "slug": "claimcheck",
@@ -898,7 +1996,7 @@
      "view": "mobile"
     }
    ],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/claimcheck"
   },
   {
    "slug": "papertrail",
@@ -914,7 +2012,7 @@
    "finished": "2026-11-30T14:31:15Z",
    "kept": false,
    "images": [],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/papertrail"
   },
   {
    "slug": "clockworktide",
@@ -939,7 +2037,7 @@
      "view": "mobile"
     }
    ],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/clockworktide"
   },
   {
    "slug": "signaldrift",
@@ -964,7 +2062,7 @@
      "view": "mobile"
     }
    ],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/signaldrift"
   },
   {
    "slug": "tidemaze",
@@ -989,7 +2087,7 @@
      "view": "mobile"
     }
    ],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/tidemaze"
   },
   {
    "slug": "driftnote",
@@ -1006,7 +2104,7 @@
    "finished": "2026-11-30T11:41:22Z",
    "kept": false,
    "images": [],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/driftnote"
   },
   {
    "slug": "clipledger",
@@ -1031,7 +2129,7 @@
      "view": "mobile"
     }
    ],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/clipledger"
   },
   {
    "slug": "shelfcheck",
@@ -1057,7 +2155,7 @@
      "view": "mobile"
     }
    ],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/shelfcheck"
   },
   {
    "slug": "promptlens",
@@ -1074,7 +2172,7 @@
    "finished": "2026-11-30T09:41:10Z",
    "kept": false,
    "images": [],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/promptlens"
   },
   {
    "slug": "harborquest",
@@ -1099,7 +2197,7 @@
      "view": "mobile"
     }
    ],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/harborquest"
   },
   {
    "slug": "runepath",
@@ -1124,7 +2222,7 @@
      "view": "mobile"
     }
    ],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/runepath"
   },
   {
    "slug": "mossgarden",
@@ -1149,7 +2247,7 @@
      "view": "mobile"
     }
    ],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/mossgarden"
   },
   {
    "slug": "emberdrift",
@@ -1165,7 +2263,7 @@
    "finished": "2026-11-30T06:55:42Z",
    "kept": false,
    "images": [],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/emberdrift"
   },
   {
    "slug": "tidetower",
@@ -1190,7 +2288,7 @@
      "view": "mobile"
     }
    ],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/tidetower"
   },
   {
    "slug": "docdrift",
@@ -1207,7 +2305,7 @@
    "finished": "2026-11-30T06:12:19Z",
    "kept": false,
    "images": [],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/docdrift"
   },
   {
    "slug": "outcomelog",
@@ -1224,7 +2322,7 @@
    "finished": "2026-11-30T05:22:37Z",
    "kept": false,
    "images": [],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/outcomelog"
   },
   {
    "slug": "repobrief",
@@ -1250,7 +2348,7 @@
      "view": "mobile"
     }
    ],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/repobrief"
   },
   {
    "slug": "ledgerquest",
@@ -1275,7 +2373,7 @@
      "view": "mobile"
     }
    ],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/ledgerquest"
   },
   {
    "slug": "echoreef",
@@ -1300,7 +2398,7 @@
      "view": "mobile"
     }
    ],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/echoreef"
   },
   {
    "slug": "prismpath",
@@ -1325,7 +2423,7 @@
      "view": "mobile"
     }
    ],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/prismpath"
   },
   {
    "slug": "nightshift",
@@ -1350,7 +2448,7 @@
      "view": "mobile"
     }
    ],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/nightshift"
   },
   {
    "slug": "shiftlog",
@@ -1376,7 +2474,7 @@
      "view": "mobile"
     }
    ],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/shiftlog"
   },
   {
    "slug": "vaultlint",
@@ -1393,7 +2491,7 @@
    "finished": "2026-11-30T00:59:27Z",
    "kept": false,
    "images": [],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/vaultlint"
   },
   {
    "slug": "changelogpilot",
@@ -1410,7 +2508,7 @@
    "finished": "2026-11-30T00:20:29Z",
    "kept": false,
    "images": [],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/changelogpilot"
   },
   {
    "slug": "morningbrief",
@@ -1436,7 +2534,7 @@
      "view": "mobile"
     }
    ],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/morningbrief"
   },
   {
    "slug": "evidenceboard",
@@ -1462,7 +2560,7 @@
      "view": "mobile"
     }
    ],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/evidenceboard"
   },
   {
    "slug": "worddrift",
@@ -1487,7 +2585,7 @@
      "view": "mobile"
     }
    ],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/worddrift"
   },
   {
    "slug": "pixelharvest",
@@ -1512,7 +2610,7 @@
      "view": "mobile"
     }
    ],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/pixelharvest"
   },
   {
    "slug": "starling",
@@ -1528,7 +2626,7 @@
    "finished": "2026-11-29T21:08:38Z",
    "kept": false,
    "images": [],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/starling"
   },
   {
    "slug": "lanterntrail",
@@ -1553,7 +2651,7 @@
      "view": "mobile"
     }
    ],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/lanterntrail"
   },
   {
    "slug": "inboxlens",
@@ -1579,7 +2677,7 @@
      "view": "mobile"
     }
    ],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/inboxlens"
   },
   {
    "slug": "readingroom",
@@ -1605,7 +2703,7 @@
      "view": "mobile"
     }
    ],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/readingroom"
   },
   {
    "slug": "ideabox",
@@ -1631,7 +2729,7 @@
      "view": "mobile"
     }
    ],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/ideabox"
   },
   {
    "slug": "habitledger",
@@ -1657,7 +2755,7 @@
      "view": "mobile"
     }
    ],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/habitledger"
   },
   {
    "slug": "linkvault",
@@ -1683,7 +2781,7 @@
      "view": "mobile"
     }
    ],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/linkvault"
   },
   {
    "slug": "sessionledger",
@@ -1709,7 +2807,7 @@
      "view": "mobile"
     }
    ],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/sessionledger"
   },
   {
    "slug": "driftwood",
@@ -1734,7 +2832,7 @@
      "view": "mobile"
     }
    ],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/driftwood"
   },
   {
    "slug": "echocards",
@@ -1759,7 +2857,7 @@
      "view": "mobile"
     }
    ],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/echocards"
   },
   {
    "slug": "name-4",
@@ -1784,7 +2882,7 @@
      "view": "mobile"
     }
    ],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/name-4"
   },
   {
    "slug": "stackline",
@@ -1800,7 +2898,7 @@
    "finished": "2026-11-26T14:12:12Z",
    "kept": false,
    "images": [],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/stackline"
   },
   {
    "slug": "notediff",
@@ -1817,7 +2915,7 @@
    "finished": "2026-11-26T13:48:11Z",
    "kept": false,
    "images": [],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/notediff"
   },
   {
    "slug": "brief",
@@ -1843,7 +2941,7 @@
      "view": "mobile"
     }
    ],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/brief"
   },
   {
    "slug": "name-3",
@@ -1869,7 +2967,7 @@
      "view": "mobile"
     }
    ],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/name-3"
   },
   {
    "slug": "envdiff",
@@ -1886,7 +2984,7 @@
    "finished": "2026-11-26T11:25:37Z",
    "kept": false,
    "images": [],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/envdiff"
   },
   {
    "slug": "focustrail",
@@ -1912,7 +3010,7 @@
      "view": "mobile"
     }
    ],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/focustrail"
   },
   {
    "slug": "name-2",
@@ -1937,7 +3035,7 @@
      "view": "mobile"
     }
    ],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/name-2"
   },
   {
    "slug": "rogueascii",
@@ -1953,7 +3051,7 @@
    "finished": "2026-11-26T08:17:29Z",
    "kept": false,
    "images": [],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/rogueascii"
   },
   {
    "slug": "name",
@@ -1969,7 +3067,7 @@
    "finished": "2026-11-26T07:41:35Z",
    "kept": false,
    "images": [],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/name"
   },
   {
    "slug": "agendanote",
@@ -1994,7 +3092,7 @@
      "view": "mobile"
     }
    ],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/agendanote"
   },
   {
    "slug": "vaultpress",
@@ -2019,7 +3117,7 @@
      "view": "mobile"
     }
    ],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/vaultpress"
   },
   {
    "slug": "handshake",
@@ -2035,7 +3133,7 @@
    "finished": "2026-11-26T03:37:35Z",
    "kept": false,
    "images": [],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/handshake"
   },
   {
    "slug": "spriteforge",
@@ -2060,7 +3158,7 @@
      "view": "mobile"
     }
    ],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/spriteforge"
   },
   {
    "slug": "diffprompt",
@@ -2076,7 +3174,7 @@
    "finished": "2026-11-24T19:02:22Z",
    "kept": false,
    "images": [],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/diffprompt"
   },
   {
    "slug": "sentrydeck-engine",
@@ -2092,7 +3190,7 @@
    "finished": "2026-11-24T07:02:37Z",
    "kept": false,
    "images": [],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/sentrydeck-engine"
   },
   {
    "slug": "gridstreak",
@@ -2117,7 +3215,7 @@
      "view": "mobile"
     }
    ],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/gridstreak"
   },
   {
    "slug": "sentryarena",
@@ -2133,7 +3231,7 @@
    "finished": "2026-11-24T04:55:54Z",
    "kept": false,
    "images": [],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/sentryarena"
   },
   {
    "slug": "sentry-workshop-td",
@@ -2149,7 +3247,7 @@
    "finished": "2026-11-24T03:02:41Z",
    "kept": false,
    "images": [],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/sentry-workshop-td"
   },
   {
    "slug": "sentrysort",
@@ -2173,7 +3271,7 @@
      "view": "mobile"
     }
    ],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/sentrysort"
   },
   {
    "slug": "sentry-dep",
@@ -2189,7 +3287,7 @@
    "finished": "2026-11-22T05:47:34Z",
    "kept": false,
    "images": [],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/sentry-dep"
   },
   {
    "slug": "sentry-playground",
@@ -2206,7 +3304,7 @@
    "finished": "2026-11-22T02:31:55Z",
    "kept": false,
    "images": [],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/sentry-playground"
   },
   {
    "slug": "sentryannotate",
