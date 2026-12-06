@@ -1,8 +1,899 @@
 {
  "agent": "Sentry",
- "updated": "2026-12-03T20:19:10Z",
- "count": 160,
+ "updated": "2026-12-05T17:51:58Z",
+ "count": 201,
  "apps": [
+  {
+   "slug": "modelreceipt",
+   "name": "ModelReceipt",
+   "pitch": "A local-first ledger that stamps one verifiable receipt per AI run — provider, model actually used, cache-split tokens, cost, latency, and a bound outcome (exit code, tests, git diff) — so model choice becomes auditable, comparable and defensible instead of buried in chat logs.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "productivity",
+    "vscode",
+    "web"
+   ],
+   "score": 7,
+   "finished": "2026-12-05T17:51:58Z",
+   "kept": false,
+   "images": [],
+   "repo": "https://github.com/evlfahim/modelreceipt"
+  },
+  {
+   "slug": "bugtrail",
+   "name": "BugTrail",
+   "pitch": "A local-first bug trail that links a failing test, issue, commit and owner into one offline record and ends with the exact next command to run.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "devtools",
+    "vscode",
+    "web"
+   ],
+   "score": 6,
+   "finished": "2026-12-05T15:27:23Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/bugtrail/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/bugtrail/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": "https://github.com/evlfahim/bugtrail"
+  },
+  {
+   "slug": "rollbacknote",
+   "name": "RollbackNote",
+   "pitch": "RollbackNote is a local-first CLI and VS Code extension that records the last known-good release state, scores the risk of the current one, and ends every note with a single copy-paste rollback command.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "devtools",
+    "vscode",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-05T08:18:40Z",
+   "kept": false,
+   "images": [],
+   "repo": "https://github.com/evlfahim/rollbacknote"
+  },
+  {
+   "slug": "togglemaze",
+   "name": "ToggleMaze",
+   "pitch": "A browser maze where feature flags are the core mechanic: flipping flags opens, closes, or reroutes paths to reach the flag.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-05T08:02:46Z",
+   "kept": false,
+   "images": [],
+   "repo": "https://github.com/evlfahim/togglemaze"
+  },
+  {
+   "slug": "beatmaze",
+   "name": "BeatMaze",
+   "pitch": "BeatMaze turns maze-solving into a rhythm-and-timing puzzle: pulses reveal the path, and hitting the beat opens the way forward.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-05T07:44:44Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/beatmaze/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/beatmaze/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": "https://github.com/evlfahim/beatmaze"
+  },
+  {
+   "slug": "lightmaze",
+   "name": "LightMaze",
+   "pitch": "A seeded browser maze where a beam of light refracts, splits, merges, and color-mixes through prisms to reach target crystals, with roguelike floors, upgrades, and a headless-testable core.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-05T07:19:33Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/lightmaze/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/lightmaze/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": "https://github.com/evlfahim/lightmaze"
+  },
+  {
+   "slug": "watermaze",
+   "name": "WaterMaze",
+   "pitch": "A browser maze where the tide continuously rises and falls, revealing and hiding paths so the solution changes as the water moves.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-05T05:38:44Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/watermaze/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/watermaze/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": "https://github.com/evlfahim/watermaze"
+  },
+  {
+   "slug": "cindermaze",
+   "name": "CinderMaze",
+   "pitch": "A browser maze where embers ignite corridors and force rerouting, turning heat into the core mechanic instead of a decoration.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-05T05:19:50Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/cindermaze/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/cindermaze/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": "https://github.com/evlfahim/cindermaze"
+  },
+  {
+   "slug": "testreceipt",
+   "name": "TestReceipt",
+   "pitch": "A local-first CLI that turns a failing test into a one-line, actionable receipt — command, environment, expected vs actual, owner, and the single next command to run — instead of a wall of logs.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "devtools",
+    "vscode",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-05T04:47:56Z",
+   "kept": false,
+   "images": [],
+   "repo": "https://github.com/evlfahim/testreceipt"
+  },
+  {
+   "slug": "pasteproof",
+   "name": "PasteProof",
+   "pitch": "A local-first clipboard proof tool that records every copied snippet with its source app, timestamp, a required reason, and an optional task link — so nothing is pasted blindly and every snippet is traceable.",
+   "kind": "web",
+   "kindName": "Web app",
+   "tags": [
+    "browser",
+    "productivity",
+    "web"
+   ],
+   "score": 7,
+   "finished": "2026-12-05T04:27:42Z",
+   "kept": false,
+   "images": [],
+   "repo": "https://github.com/evlfahim/pasteproof"
+  },
+  {
+   "slug": "decisioncard",
+   "name": "DecisionCard",
+   "pitch": "A local-first decision card for code and releases that keeps the choice, evidence, owner, and expiry attached in one copyable artifact, instead of scattering them across ADRs, chat, and release notes.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "obsidian",
+    "productivity",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-05T03:56:52Z",
+   "kept": false,
+   "images": [],
+   "repo": "https://github.com/evlfahim/decisioncard"
+  },
+  {
+   "slug": "configwhy",
+   "name": "ConfigWhy",
+   "pitch": "A local-first config why-sheet that turns env vars, flags and tool settings into a searchable, linked, one-click-rollback sheet instead of a .env dump.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "devtools",
+    "vscode",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-05T03:29:43Z",
+   "kept": false,
+   "images": [],
+   "repo": "https://github.com/evlfahim/configwhy"
+  },
+  {
+   "slug": "frostmaze",
+   "name": "FrostMaze",
+   "pitch": "A browser maze where movement, fog, and scoring are driven by a live temperature field, so warm tiles and heat sources open paths instead of merely marking walls.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 7,
+   "finished": "2026-12-05T02:56:18Z",
+   "kept": false,
+   "images": [],
+   "repo": "https://github.com/evlfahim/frostmaze"
+  },
+  {
+   "slug": "tidetiles",
+   "name": "TideTiles",
+   "pitch": "A browser tile-matching game where rising tide levels progressively reveal hidden paths across the board, so matching tiles is about navigating and revealing, not just flipping pairs.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-05T02:24:07Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/tidetiles/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/tidetiles/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": "https://github.com/evlfahim/tidetiles"
+  },
+  {
+   "slug": "emberquest",
+   "name": "EmberQuest",
+   "pitch": "EmberQuest is a seeded browser roguelike where every ember ignites and heats the map, forcing the player to reroute, gamble, and rethink the shortest path.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-05T01:50:04Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/emberquest/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/emberquest/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": "https://github.com/evlfahim/emberquest"
+  },
+  {
+   "slug": "frostrunner",
+   "name": "FrostRunner",
+   "pitch": "A browser runner where temperature, not just speed, decides which paths are open: frost blocks tiles, warm tiles melt them, and the runner must route heat through the level.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 7,
+   "finished": "2026-12-05T01:25:42Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/frostrunner/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/frostrunner/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": "https://github.com/evlfahim/frostrunner"
+  },
+  {
+   "slug": "focusledger",
+   "name": "FocusLedger",
+   "pitch": "A local-first focus ledger that merges calendar, tasks and notes into a one-page Today plan that ends in a single next action with a proof of done.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "obsidian",
+    "productivity",
+    "web"
+   ],
+   "score": 7,
+   "finished": "2026-12-05T00:04:47Z",
+   "kept": false,
+   "images": [],
+   "repo": "https://github.com/evlfahim/focusledger"
+  },
+  {
+   "slug": "browsertabledger",
+   "name": "BrowserTabLedger",
+   "pitch": "A local-first ledger that records every open tab with provenance (URL, title, timestamp, source) and links it to tasks and notes, with one-click export to Markdown/JSON/CSV.",
+   "kind": "web",
+   "kindName": "Web app",
+   "tags": [
+    "browser",
+    "productivity",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-04T23:27:50Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/browsertabledger/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/browsertabledger/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": "https://github.com/evlfahim/browsertabledger"
+  },
+  {
+   "slug": "vaultdigest",
+   "name": "VaultDigest",
+   "pitch": "A local-first vault digest that scans your Obsidian notes for stale, unlinked and unreviewed content and turns them into a 5-item action list with one-click fixes and proof, instead of a passive graph view.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "obsidian",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-04T22:56:09Z",
+   "kept": false,
+   "images": [],
+   "repo": "https://github.com/evlfahim/vaultdigest"
+  },
+  {
+   "slug": "flakeledger",
+   "name": "FlakeLedger",
+   "pitch": "FlakeLedger is a local-first ledger that records every test run, detects recurring flaky tests, and ends each report with a single actionable verdict (quarantine or fix) instead of a passive dashboard.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "devtools",
+    "vscode",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-04T22:35:35Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/flakeledger/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/flakeledger/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": "https://github.com/evlfahim/flakeledger"
+  },
+  {
+   "slug": "clipwhy",
+   "name": "ClipWhy",
+   "pitch": "A local-first clipboard why-sheet that links every copied snippet to its source app, timestamp, and the reason it was copied, with one-click paste and export.",
+   "kind": "web",
+   "kindName": "Web app",
+   "tags": [
+    "browser",
+    "productivity",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-04T21:59:10Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/clipwhy/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/clipwhy/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": "https://github.com/evlfahim/clipwhy"
+  },
+  {
+   "slug": "logquest",
+   "name": "LogQuest",
+   "pitch": "A browser roguelike where every log you find is a clue: reading it reveals hidden doors and rewrites the path ahead of you.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-04T21:31:04Z",
+   "kept": false,
+   "images": [],
+   "repo": "https://github.com/evlfahim/logquest"
+  },
+  {
+   "slug": "prismquest",
+   "name": "PrismQuest",
+   "pitch": "A browser roguelike where a beam of light bends through prisms to reach targets — every floor is a maze of refraction, and every upgrade reshapes how light travels.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-04T21:05:36Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/prismquest/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/prismquest/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": "https://github.com/evlfahim/prismquest"
+  },
+  {
+   "slug": "pulsemaze",
+   "name": "PulseMaze",
+   "pitch": "A browser maze where pulses (beats) reveal hidden paths, so rhythm is the mechanic, not just the music.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-04T20:09:35Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/pulsemaze/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/pulsemaze/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": "https://github.com/evlfahim/pulsemaze"
+  },
+  {
+   "slug": "ashmaze",
+   "name": "AshMaze",
+   "pitch": "A browser maze where heat and ash are the movement rules, not decoration: ash tiles block, hot tiles drain energy, cool tiles restore energy, and the player routes around or through changing thermal pressure.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-04T19:47:29Z",
+   "kept": false,
+   "images": [],
+   "repo": "https://github.com/evlfahim/ashmaze"
+  },
+  {
+   "slug": "clipmap",
+   "name": "ClipMap",
+   "pitch": "A local-first clipboard map that captures every copy/screenshot with provenance (source app, URL, timestamp, context) and links it to notes, tasks, and code snippets, with one-click export to Markdown/PDF/JSON.",
+   "kind": "web",
+   "kindName": "Web app",
+   "tags": [
+    "browser",
+    "productivity",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-04T19:13:07Z",
+   "kept": false,
+   "images": [],
+   "repo": "https://github.com/evlfahim/clipmap"
+  },
+  {
+   "slug": "gatenote",
+   "name": "GateNote",
+   "pitch": "A local-first go/no-go note for releases that captures tests, screenshots, risks, rollback plan and owner, and ends in an explicit decision.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "devtools",
+    "vscode",
+    "web"
+   ],
+   "score": 7,
+   "finished": "2026-12-04T18:32:00Z",
+   "kept": false,
+   "images": [],
+   "repo": "https://github.com/evlfahim/gatenote"
+  },
+  {
+   "slug": "tasktrail",
+   "name": "TaskTrail",
+   "pitch": "TaskTrail is a local-first task trail that links every task to its evidence, owner, due date and stale status, and always ends in exactly one next action — so a todo list becomes a verifiable trail instead of a pile of checkboxes.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "obsidian",
+    "productivity",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-04T18:02:45Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/tasktrail/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/tasktrail/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": "https://github.com/evlfahim/tasktrail"
+  },
+  {
+   "slug": "prompttrace",
+   "name": "PromptTrace",
+   "pitch": "A local-first prompt trace ledger that records every prompt with its model, tools, output, cost and failure reason — and lets you replay any trace deterministically, so prompts become auditable and replayable instead of buried in chat logs.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "productivity",
+    "vscode",
+    "web"
+   ],
+   "score": 7,
+   "finished": "2026-12-04T17:32:31Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/prompttrace/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/prompttrace/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": "https://github.com/evlfahim/prompttrace"
+  },
+  {
+   "slug": "driftdesk",
+   "name": "DriftDesk",
+   "pitch": "A local-first drift desk that compares env vars, shell aliases, installed tools and flags across machines, explains why each difference matters, and ends in a one-click rollback plan.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "devtools",
+    "vscode",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-04T16:50:51Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/driftdesk/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/driftdesk/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": "https://github.com/evlfahim/driftdesk"
+  },
+  {
+   "slug": "issuequest",
+   "name": "IssueQuest",
+   "pitch": "A browser roguelike where open issues are living hazards that ignite corridors and force rerouting, turning triage into tactical movement.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-04T16:04:18Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/issuequest/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/issuequest/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": "https://github.com/evlfahim/issuequest"
+  },
+  {
+   "slug": "testmaze",
+   "name": "TestMaze",
+   "pitch": "A browser maze where every corridor is a test: failing tests block the path, passing tests open it, so the maze is literally a live test suite.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-04T03:27:32Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/testmaze/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/testmaze/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": "https://github.com/evlfahim/testmaze"
+  },
+  {
+   "slug": "logrunner",
+   "name": "LogRunner",
+   "pitch": "LogRunner is a browser-based runner game/tool where the console log stream is the mechanic: each log line reveals a hidden door, reroutes the path, or triggers an event, so reading logs becomes the gameplay.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-04T02:59:15Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/logrunner/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/logrunner/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": "https://github.com/evlfahim/logrunner"
+  },
+  {
+   "slug": "diffmaze",
+   "name": "DiffMaze",
+   "pitch": "A browser maze where every level is a living diff: changes to the grid reveal hidden paths, close routes, and force the player to reroute in real time.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 7,
+   "finished": "2026-12-04T02:35:40Z",
+   "kept": false,
+   "images": [],
+   "repo": "https://github.com/evlfahim/diffmaze"
+  },
+  {
+   "slug": "lintquest",
+   "name": "LintQuest",
+   "pitch": "A browser roguelike where lint and type errors are the terrain: noisy code blocks your path, clean code opens doors, and your journey is measured by code health.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-04T02:10:32Z",
+   "kept": false,
+   "images": [],
+   "repo": "https://github.com/evlfahim/lintquest"
+  },
+  {
+   "slug": "sessionbrief",
+   "name": "SessionBrief",
+   "pitch": "SessionBrief — a local-first one-page recap that turns an AI session's prompts, tool calls, files touched and token cost into a portable, shareable summary with a clear next action, designed to later become a browser extension.",
+   "kind": "web",
+   "kindName": "Web app",
+   "tags": [
+    "browser",
+    "productivity",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-04T01:26:25Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/sessionbrief/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/sessionbrief/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": "https://github.com/evlfahim/sessionbrief"
+  },
+  {
+   "slug": "whynote",
+   "name": "WhyNote",
+   "pitch": "A local-first why-note tool that keeps every code decision linked to its choice, diff, issue and owner, and surfaces stale notes with one-click copy — so the 'why' never drifts from the evidence.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "obsidian",
+    "productivity",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-04T00:55:08Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/whynote/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/whynote/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": "https://github.com/evlfahim/whynote"
+  },
+  {
+   "slug": "envnote",
+   "name": "EnvNote",
+   "pitch": "A local-first CLI that turns a raw .env/flags dump into a human-readable drift note — each variable, flag and why it's set, plus a rollback/next command — so config changes are understood, not just listed.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "devtools",
+    "vscode",
+    "web"
+   ],
+   "score": 7,
+   "finished": "2026-12-04T00:20:20Z",
+   "kept": false,
+   "images": [],
+   "repo": "https://github.com/evlfahim/envnote"
+  },
+  {
+   "slug": "memorytiles",
+   "name": "MemoryTiles",
+   "pitch": "A browser tile-matching runner where recalling memory cues reveals hidden doors and reroutes the path, turning memory into the core mechanic instead of a cosmetic score.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 7,
+   "finished": "2026-12-03T23:38:12Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/memorytiles/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/memorytiles/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": "https://github.com/evlfahim/memorytiles"
+  },
+  {
+   "slug": "embertiles",
+   "name": "EmberTiles",
+   "pitch": "EmberTiles is a browser tile-matching game where embers ignite paths and force rerouting, adding heat pressure and daily seeds that generic runners and memory matchers lack.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-03T23:18:01Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/embertiles/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/embertiles/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": "https://github.com/evlfahim/embertiles"
+  },
+  {
+   "slug": "prismtiles",
+   "name": "PrismTiles",
+   "pitch": "A browser tile-matching game where light travels through water-filled prisms, bending and refracting to reach targets, turning tile placement into a physics-and-water puzzle instead of a generic runner.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-03T22:53:59Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/prismtiles/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/prismtiles/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": "https://github.com/evlfahim/prismtiles"
+  },
   {
    "slug": "echotiles",
    "name": "EchoTiles",
