@@ -1,8 +1,201 @@
 {
  "agent": "Sentry",
- "updated": "2026-12-05T17:51:58Z",
- "count": 201,
+ "updated": "2026-12-07T13:55:44Z",
+ "count": 210,
  "apps": [
+  {
+   "slug": "receipts",
+   "name": "Receipts",
+   "pitch": "A local-first handoff note generator where every line — what changed, what's blocked, what to pick up — carries a proof link that is re-verified against git, files, and test runs, and the whole note ends in a one-click post.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "obsidian",
+    "productivity",
+    "web"
+   ],
+   "score": 7,
+   "finished": "2026-12-07T13:55:44Z",
+   "kept": false,
+   "images": [],
+   "repo": "https://github.com/evlfahim/receipts"
+  },
+  {
+   "slug": "pingledger-interrupt-ledger-rule-forge",
+   "name": "PingLedger — Interrupt Ledger & Rule Forge",
+   "pitch": "A local-first ledger that records every notification with its app, time and active task, clusters the noise, and forges the history into one-click mute/defer/batch rules you can backtest against your own past before you apply them — and undo afterwards.",
+   "kind": "web",
+   "kindName": "Web app",
+   "tags": [
+    "browser",
+    "productivity",
+    "web"
+   ],
+   "score": 6,
+   "finished": "2026-12-07T11:49:57Z",
+   "kept": false,
+   "images": [],
+   "repo": "https://github.com/evlfahim/pingledger-interrupt-ledger-rule-forge"
+  },
+  {
+   "slug": "portledger",
+   "name": "PortLedger",
+   "pitch": "A local-first ledger that doesn't just tell you which process holds port 3000 — it remembers who reserved it, why, which project it belongs to, who else is fighting for it, and ends in a one-click kill or reassign instead of a wall of text.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "devtools",
+    "vscode",
+    "web"
+   ],
+   "score": 7,
+   "finished": "2026-12-07T09:34:48Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/portledger/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/portledger/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": "https://github.com/evlfahim/portledger"
+  },
+  {
+   "slug": "depledger",
+   "name": "DepLedger",
+   "pitch": "A local-first dependency ledger that records *why* every pin exists, what changed since, how risky a bump is, and then applies the bump with verification and automatic rollback — so decisions carry their reasoning instead of arriving as a bare PR diff.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "devtools",
+    "vscode",
+    "web"
+   ],
+   "score": 7,
+   "finished": "2026-12-07T07:15:18Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/depledger/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/depledger/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": "https://github.com/evlfahim/depledger"
+  },
+  {
+   "slug": "glaciermaze",
+   "name": "GlacierMaze",
+   "pitch": "A single-player browser maze where the walls are ice under stress: you pump pressure into the glacier to crack open hidden routes, but every crack bleeds meltwater and pushes the whole shelf toward calving.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": null,
+   "finished": "2026-12-07T04:41:53Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/glaciermaze/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/glaciermaze/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": "https://github.com/evlfahim/glaciermaze"
+  },
+  {
+   "slug": "reefrunner",
+   "name": "ReefRunner",
+   "pitch": "An endless reef runner where the water itself is the mechanic: a live, divergence-free current field shoves you off line, scours silt off hidden coral doors, and reroutes the corridor ahead — so you read the flow instead of just tapping at the right time.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 7,
+   "finished": "2026-12-07T01:51:32Z",
+   "kept": false,
+   "images": [],
+   "repo": "https://github.com/evlfahim/reefrunner"
+  },
+  {
+   "slug": "sparkmaze",
+   "name": "SparkMaze",
+   "pitch": "A browser maze where you are the spark: your trail ignites corridors, fire spreads and burns your retreat shut, so the maze you are solving is actively rewriting itself and you must reroute on the fly — with one shared daily seed for everyone.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-06T20:37:35Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/sparkmaze/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/sparkmaze/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": "https://github.com/evlfahim/sparkmaze"
+  },
+  {
+   "slug": "lensrunner",
+   "name": "LensRunner",
+   "pitch": "A browser runner where you are a live photon: place and rotate lenses, mirrors and prisms in real time to bend your own beam through focusing, dispersion and total internal reflection before the beam breaks, dims, or misses the color-keyed receiver ahead of you.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 7,
+   "finished": "2026-12-06T18:32:44Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/lensrunner/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/lensrunner/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": "https://github.com/evlfahim/lensrunner"
+  },
+  {
+   "slug": "orphannote",
+   "name": "OrphanNote",
+   "pitch": "A local-first indexer that finds notes with no real links and hands you ranked, explainable link candidates (tasks, code identifiers, tags, text) that you connect with a single click instead of squinting at a graph.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "obsidian",
+    "web"
+   ],
+   "score": null,
+   "finished": "2026-12-06T11:20:40Z",
+   "kept": false,
+   "images": [],
+   "repo": "https://github.com/evlfahim/orphannote"
+  },
   {
    "slug": "modelreceipt",
    "name": "ModelReceipt",
