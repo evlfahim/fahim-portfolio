@@ -1,8 +1,74 @@
 {
  "agent": "Sentry",
- "updated": "2026-12-07T13:55:44Z",
- "count": 210,
+ "updated": "2026-12-09T15:37:46Z",
+ "count": 213,
  "apps": [
+  {
+   "slug": "magnetrunner",
+   "name": "MagnetRunner",
+   "pitch": "A browser endless runner where you have almost no jump control — instead you hold to charge a polarity flip and get slung through the level by attracting or repelling from metal and magnet tiles mid-air.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 7,
+   "finished": "2026-12-09T15:37:46Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/magnetrunner/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/magnetrunner/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": "https://github.com/evlfahim/magnetrunner"
+  },
+  {
+   "slug": "gravityquest",
+   "name": "GravityQuest",
+   "pitch": "A browser roguelike where gravity is the only verb you truly control: hold to charge a flip, and the floor becomes the ceiling, loot rains upward, and everything that was chasing you is suddenly walking overhead.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 6,
+   "finished": "2026-12-09T13:42:23Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/gravityquest/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/gravityquest/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": "https://github.com/evlfahim/gravityquest"
+  },
+  {
+   "slug": "chronomaze",
+   "name": "ChronoMaze",
+   "pitch": "A seeded browser maze where every completed loop replays your past self as a solid echo — and the real puzzle is deliberately walking the path that makes your own history open the gates you need next time.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 7,
+   "finished": "2026-12-09T08:31:45Z",
+   "kept": false,
+   "images": [],
+   "repo": "https://github.com/evlfahim/chronomaze"
+  },
   {
    "slug": "receipts",
    "name": "Receipts",
