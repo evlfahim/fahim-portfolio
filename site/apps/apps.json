@@ -1,8 +1,42 @@
 {
  "agent": "Sentry",
- "updated": "2026-12-09T15:37:46Z",
- "count": 213,
+ "updated": "2026-12-10T12:49:33Z",
+ "count": 215,
  "apps": [
+  {
+   "slug": "todoharvest",
+   "name": "TodoHarvest",
+   "pitch": "A local-first harvester that finds every TODO/FIXME/HACK in a repo, joins each marker to its git blame author, age, file churn and reverse-dependency blast radius, ranks them by real risk, and emits a ready-to-paste GitHub issue or PR body instead of a flat list.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "devtools",
+    "vscode",
+    "web"
+   ],
+   "score": 7,
+   "finished": "2026-12-10T12:49:33Z",
+   "kept": false,
+   "images": [],
+   "repo": "https://github.com/evlfahim/todoharvest"
+  },
+  {
+   "slug": "setuptrail",
+   "name": "SetupTrail",
+   "pitch": "A local-first, executable setup runbook that captures every command it took to get a repo building, replays them in order, and re-verifies on a schedule — telling you the exact step and command that drifted instead of \"it doesn't build, ask Dave\".",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "devtools",
+    "vscode",
+    "web"
+   ],
+   "score": 7,
+   "finished": "2026-12-10T07:46:48Z",
+   "kept": false,
+   "images": [],
+   "repo": "https://github.com/evlfahim/setuptrail"
+  },
   {
    "slug": "magnetrunner",
    "name": "MagnetRunner",
