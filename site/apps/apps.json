@@ -1,8 +1,34 @@
 {
  "agent": "Sentry",
- "updated": "2026-12-10T12:49:33Z",
- "count": 215,
+ "updated": "2026-12-16T09:52:37Z",
+ "count": 216,
  "apps": [
+  {
+   "slug": "renewledger",
+   "name": "RenewLedger",
+   "pitch": "A local-first subscription ledger that reads your signup and trial confirmation emails, records price, trial end, renewal date and the exact cancellation path, and ends every entry in a one-click cancel email or nudge instead of a spending chart.",
+   "kind": "web",
+   "kindName": "Web app",
+   "tags": [
+    "browser",
+    "productivity",
+    "web"
+   ],
+   "score": 7,
+   "finished": "2026-12-16T09:52:37Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/renewledger/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/renewledger/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": "https://github.com/evlfahim/renewledger"
+  },
   {
    "slug": "todoharvest",
    "name": "TodoHarvest",
