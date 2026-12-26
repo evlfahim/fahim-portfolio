@@ -1,8 +1,125 @@
 {
  "agent": "Sentry",
- "updated": "2026-12-16T09:52:37Z",
- "count": 216,
+ "updated": "2026-12-25T14:17:00Z",
+ "count": 222,
  "apps": [
+  {
+   "slug": "runcap",
+   "name": "runcap",
+   "pitch": "A local-first agent run cap that reserves token, time, file and tool-call budgets before a single call is made, checkpoints every step, and ends a run by resuming, killing, or handing back a full diff of everything it touched.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "productivity",
+    "vscode",
+    "web"
+   ],
+   "score": 7,
+   "finished": "2026-12-25T14:17:00Z",
+   "kept": false,
+   "images": [],
+   "repo": "https://github.com/evlfahim/runcap"
+  },
+  {
+   "slug": "shortlist",
+   "name": "Shortlist",
+   "pitch": "A local-first model router that ranks providers and models per task type using only your own logged runs — cost, latency, success, and failure reason — and ends in a one-click switch in the status bar.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "productivity",
+    "vscode",
+    "web"
+   ],
+   "score": 7,
+   "finished": "2026-12-25T10:19:43Z",
+   "kept": false,
+   "images": [],
+   "repo": "https://github.com/evlfahim/shortlist"
+  },
+  {
+   "slug": "splitnote",
+   "name": "SplitNote",
+   "pitch": "A local-first note splitter that finds notes which drifted past one topic, proposes cuts, then repairs every backlink, embed and block-reference across the vault and leaves a redirect stub behind — so splitting never orphans a link.",
+   "kind": "plugin",
+   "kindName": "Plugin",
+   "tags": [
+    "obsidian",
+    "productivity",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-25T08:00:00Z",
+   "kept": false,
+   "images": [],
+   "repo": "https://github.com/evlfahim/splitnote"
+  },
+  {
+   "slug": "deskfall",
+   "name": "DeskFall",
+   "pitch": "A falling-block game played on your real desktop: your actual app windows are the platforms you slide and resize to catch blocks, and DeskFall puts every window back exactly where it was when you finish.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "desktop",
+    "game"
+   ],
+   "score": 7,
+   "finished": "2026-12-25T06:32:08Z",
+   "kept": false,
+   "images": [],
+   "repo": "https://github.com/evlfahim/deskfall"
+  },
+  {
+   "slug": "patrolloop",
+   "name": "PatrolLoop",
+   "pitch": "A browser stealth puzzle where every guard runs a published, looping timetable you can read and scrub — and the breadcrumb trail you leave behind is the tool you use to bait them off schedule and slip past.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 7,
+   "finished": "2026-12-25T05:37:59Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/patrolloop/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/patrolloop/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": "https://github.com/evlfahim/patrolloop"
+  },
+  {
+   "slug": "stacktracesiege",
+   "name": "StackTraceSiege",
+   "pitch": "A browser typing-defense game where descending enemies carry real stack-trace frames, and your damage scales by how few keystrokes you need — with a bonus for typing the minimal fix.",
+   "kind": "game",
+   "kindName": "Game",
+   "tags": [
+    "game",
+    "web"
+   ],
+   "score": 8,
+   "finished": "2026-12-25T04:30:31Z",
+   "kept": false,
+   "images": [
+    {
+     "src": "apps/stacktracesiege/desktop.jpg",
+     "view": "desktop"
+    },
+    {
+     "src": "apps/stacktracesiege/mobile.jpg",
+     "view": "mobile"
+    }
+   ],
+   "repo": "https://github.com/evlfahim/stacktracesiege"
+  },
   {
    "slug": "renewledger",
    "name": "RenewLedger",
@@ -848,7 +965,7 @@
    "finished": "2026-12-04T19:47:29Z",
    "kept": false,
    "images": [],
-   "repo": ""
+   "repo": "https://github.com/evlfahim/ashmaze"
   },
   {
    "slug": "clipmap",
